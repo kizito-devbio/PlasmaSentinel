@@ -1,0 +1,43 @@
+dataset	sample_id	species	sample_role	raw_primary_reads	qualified_reads	distinct_genomic_windows	genome_breadth	blank_qualified_reads	expected_background_reads	predictive_tail_probability	log_predictive_tail_probability	bonferroni_adjusted_probability	adjusted_alpha	M1_call	M2_call	M3_call	M3_decision_reason
+benchmark	B01	SAUR	calibration_blank	3	3	3	0.00399703635021319	3					0.016666666666666666	1	1		calibration_blank
+benchmark	B01	KPNE	calibration_blank	0	0	0	0.0	0					0.016666666666666666	0	0		calibration_blank
+benchmark	B01	PAER	calibration_blank	0	0	0	0.0	0					0.016666666666666666	0	0		calibration_blank
+benchmark	N01	SAUR	diagnostic_sample	1	1	1	0.0006258352576063879	3	2.3333333333333335	0.8326871194438397	-0.1830973142833949	1.0	0.016666666666666666	1	0	0	insufficient_qualified_reads
+benchmark	N01	KPNE	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+benchmark	N01	PAER	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+benchmark	N02	SAUR	diagnostic_sample	1	1	1	0.0017716611375759336	3	2.3333333333333335	0.8326871194438397	-0.1830973142833949	1.0	0.016666666666666666	1	0	0	insufficient_qualified_reads
+benchmark	N02	KPNE	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+benchmark	N02	PAER	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+benchmark	N03	SAUR	diagnostic_sample	4	4	4	0.002909903134023379	3	2.3333333333333335	0.23303775553056066	-1.4565547976399518	0.6991132665916819	0.016666666666666666	1	1	0	compatible_with_contamination
+benchmark	N03	KPNE	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+benchmark	N03	PAER	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+benchmark	P01	SAUR	diagnostic_sample	958	911	277	0.500610172889463	3	2.3333333333333335	0.0	-inf	0.0	0.016666666666666666	1	1	1	genomic_and_statistical_support
+benchmark	P01	KPNE	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+benchmark	P01	PAER	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+benchmark	P02	SAUR	diagnostic_sample	1	1	1	0.00047020077837023664	3	2.3333333333333335	0.8326871194438397	-0.1830973142833949	1.0	0.016666666666666666	1	0	0	insufficient_qualified_reads
+benchmark	P02	KPNE	diagnostic_sample	89	81	75	0.033698900274737785	0	0.3333333333333333	4.704873429736403e-34	-76.73929429034705	1.4114620289209208e-33	0.016666666666666666	1	1	1	genomic_and_statistical_support
+benchmark	P02	PAER	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+benchmark	P03	SAUR	diagnostic_sample	0	0	0	0.0	3	2.3333333333333335	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+benchmark	P03	KPNE	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+benchmark	P03	PAER	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+counterfactual	B01	SAUR	calibration_blank	3	3	3	0.00399703635021319	3					0.016666666666666666	1	1		calibration_blank
+counterfactual	B01	KPNE	calibration_blank	0	0	0	0.0	0					0.016666666666666666	0	0		calibration_blank
+counterfactual	B01	PAER	calibration_blank	0	0	0	0.0	0					0.016666666666666666	0	0		calibration_blank
+counterfactual	N01	SAUR	diagnostic_sample	1	1	1	0.0006258352576063879	3	2.3333333333333335	0.8326871194438397	-0.1830973142833949	1.0	0.016666666666666666	1	0	0	insufficient_qualified_reads
+counterfactual	N01	KPNE	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+counterfactual	N01	PAER	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+counterfactual	N02	SAUR	diagnostic_sample	1	1	1	0.0017716611375759336	3	2.3333333333333335	0.8326871194438397	-0.1830973142833949	1.0	0.016666666666666666	1	0	0	insufficient_qualified_reads
+counterfactual	N02	KPNE	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+counterfactual	N02	PAER	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+counterfactual	N03	SAUR	diagnostic_sample	4	4	4	0.002912541006552805	3	2.3333333333333335	0.23303775553056066	-1.4565547976399518	0.6991132665916819	0.016666666666666666	1	1	0	compatible_with_contamination
+counterfactual	N03	KPNE	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+counterfactual	N03	PAER	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+counterfactual	P01	SAUR	diagnostic_sample	963	912	277	0.5053435054094523	3	2.3333333333333335	0.0	-inf	0.0	0.016666666666666666	1	1	1	genomic_and_statistical_support
+counterfactual	P01	KPNE	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+counterfactual	P01	PAER	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+counterfactual	P02	SAUR	diagnostic_sample	1	1	1	0.00047020077837023664	3	2.3333333333333335	0.8326871194438397	-0.1830973142833949	1.0	0.016666666666666666	1	0	0	insufficient_qualified_reads
+counterfactual	P02	KPNE	diagnostic_sample	89	82	76	0.03450703730914311	0	0.3333333333333333	1.870563921609894e-34	-77.66165321403362	5.6116917648296815e-34	0.016666666666666666	1	1	1	genomic_and_statistical_support
+counterfactual	P02	PAER	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+counterfactual	P03	SAUR	diagnostic_sample	0	0	0	0.0	3	2.3333333333333335	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+counterfactual	P03	KPNE	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads
+counterfactual	P03	PAER	diagnostic_sample	0	0	0	0.0	0	0.3333333333333333	1.0	0.0	1.0	0.016666666666666666	0	0	0	insufficient_qualified_reads

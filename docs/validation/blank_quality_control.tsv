@@ -1,0 +1,7 @@
+dataset	sample_id	species	raw_primary_reads	qualified_reads	M1_call	M2_call	M3_call	role
+benchmark	B01	SAUR	3	3	1	1	NA	contamination_calibration
+benchmark	B01	KPNE	0	0	0	0	NA	contamination_calibration
+benchmark	B01	PAER	0	0	0	0	NA	contamination_calibration
+counterfactual	B01	SAUR	3	3	1	1	NA	contamination_calibration
+counterfactual	B01	KPNE	0	0	0	0	NA	contamination_calibration
+counterfactual	B01	PAER	0	0	0	0	NA	contamination_calibration

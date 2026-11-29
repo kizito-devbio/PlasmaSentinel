@@ -1,0 +1,14 @@
+{
+  "feature_sha256": "f592a88936687e43c5b260aea6b28fca6d73f96da7fc4c42fc7e50c9901329ee",
+  "configuration_sha256": "a649ed0d37213ceb4b53f6a784318eb5cf1e36f0b73f0ef87e0873e93fb7e49a",
+  "predictions_sha256": "f1ee91b4919e5d9d1745c87f75b1d6d29a7b81c131bda9fc6e2f6e114d86b0aa",
+  "datasets": [
+    "benchmark",
+    "counterfactual"
+  ],
+  "prediction_rows": 42,
+  "adjusted_alpha": 0.016666666666666666,
+  "ground_truth_accessed": false,
+  "blank_used_for_calibration": true,
+  "blank_self_testing": false
+}

@@ -1,0 +1,13 @@
+{
+  "provenance_path": "data/heldout_validation/simulation_audit/read_provenance.tsv.gz",
+  "provenance_sha256": "dc8d9fb80a7d83758e954d183d2cacbb4388a86714115219bb7010667f1fb34c",
+  "provenance_reads": 89686,
+  "joined_target_evidence_rows": 2119,
+  "paired_diagnostic_source_reads": 1111,
+  "infection_samples": 3,
+  "composition_validation": "PASS",
+  "read_length_validation": "PASS",
+  "feature_count_reconciliation": "PASS",
+  "analysis_stage": "post_evaluation",
+  "threshold_modification": false
+}

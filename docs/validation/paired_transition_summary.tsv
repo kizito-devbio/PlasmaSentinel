@@ -1,0 +1,8 @@
+sample_id	organism	origin	generated_reads	clean_qualified	noisy_qualified	qualified_both	gained_in_noisy	lost_in_noisy	qualified_neither	clean_retention	noisy_retention
+B01	SAUR	reagent	3	3	3	3	0	0	0	1.0	1.0
+N01	SAUR	reagent	1	1	1	1	0	0	0	1.0	1.0
+N02	SAUR	reagent	2	1	1	1	0	0	1	0.5	0.5
+N03	SAUR	reagent	4	4	4	4	0	0	0	1.0	1.0
+P01	SAUR	infection	1000	912	911	906	5	6	83	0.912	0.911
+P02	KPNE	infection	100	82	81	80	1	2	17	0.82	0.81
+P02	SAUR	reagent	1	1	1	1	0	0	0	1.0	1.0

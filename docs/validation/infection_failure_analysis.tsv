@@ -1,0 +1,4 @@
+sample_id	organism	copies_per_ml	expected_recovered_genome_equivalents	realised_recovered_genome_equivalents	expected_infection_reads	realised_infection_reads	clean_qualified_infection_reads	noisy_qualified_infection_reads	probability_zero_recovery	probability_zero_generated_reads	interpretation
+P01	SAUR	10000.0	2000.0	1955	1000.0	1000	912	911	0.0	0.0	qualified_infection_evidence_present
+P02	KPNE	1000.0	200.0	199	100.0	100	82	81	1.3838965267367376e-87	6.663268949013412e-35	qualified_infection_evidence_present
+P03	PAER	10.0	2.0	1	1.0	0	0	0	0.1353352832366127	0.4552362879853127	fragment_generation_dropout

@@ -1514,3 +1514,95 @@ Unauthenticated public accessibility has not been verified.
 
 No scientific parameters or results were modified.
 
+
+## Phase 98 — Independent stochastic validation
+
+Date: 2026-11-29
+Completion: 23:24:07 WAT
+Prespecified protocol commit: a5ddfaf
+
+The original seven-sample benchmark was preserved.
+A separate seven-sample dataset was generated using seed
+308860, with all other simulation parameters unchanged.
+
+The frozen detector and its thresholds were reused without
+modification. Ground truth was used for evaluation only.
+
+### Execution
+
+- Simulation: 26.584 seconds
+- Alignment: 55.70 seconds
+- Feature extraction: 5.72 seconds
+- Classification, evaluation and error analysis: 2.17 seconds
+- Reads per sequencing condition: 89,686
+- Primary FASTQ files: 7
+- Matched error-free FASTQ files: 7
+
+### Independent ONT-like performance
+
+M1: TP=2, TN=11, FP=4, FN=1
+M2: TP=2, TN=14, FP=1, FN=1
+M3: TP=2, TN=15, FP=0, FN=1
+
+M3 sensitivity: 66.67%
+M3 specificity: 100%
+M3 PPV: 100%
+M3 NPV: 93.75%
+M3 F1: 0.8000
+M3 MCC: 0.7906
+M3 accuracy: 94.44%
+
+### Incremental contamination-model benefit
+
+The validation extraction blank contained three qualified
+S. aureus reads. Healthy donor N03 contained four qualified
+S. aureus reads across four genomic windows.
+
+M2 incorrectly classified N03 as positive.
+
+M3 correctly withheld the infection call because the
+posterior predictive tail probability (0.2330377555)
+exceeded the prespecified adjusted threshold (0.05/3).
+
+Post-evaluation provenance confirmed that all four
+qualified N03 reads originated from reagent contamination.
+
+### Low-biomass failure analysis
+
+Original P03:
+Zero recovered genome equivalents and zero infection reads.
+
+Validation P03:
+One recovered genome equivalent and zero infection reads.
+
+The two experiments demonstrate molecular recovery dropout
+and fragment generation dropout, respectively.
+
+Neither failure was caused by sequencing errors.
+
+### Paired sequencing-error analysis
+
+S. aureus:
+1000 generated infection reads, 912 clean qualified,
+911 noisy qualified.
+
+K. pneumoniae:
+100 generated infection reads, 82 clean qualified,
+81 noisy qualified.
+
+No final diagnostic decisions changed between the matched
+clean and noisy sequencing conditions.
+
+### Integrity and limitations
+
+All ten original scientific checksums passed.
+All five original frozen prediction checksums passed.
+All five validation prediction checksums passed.
+
+No thresholds or seeds were changed after evaluation.
+
+The validation experiment assesses an independent stochastic
+realisation of the same simulator. It does not establish
+external clinical generalisation or an empirical limit of
+detection.
+

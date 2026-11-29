@@ -1,0 +1,19 @@
+{
+  "seed": 308860,
+  "numpy_version": "1.26.4",
+  "samples": 7,
+  "primary_fastq_files": 7,
+  "counterfactual_fastq_files": 7,
+  "total_reads_per_dataset": 89686,
+  "total_clean_bases": 214131044,
+  "total_noisy_bases": 211558755,
+  "batch_contamination_rates": {
+    "RPIC": 11.708388795176477,
+    "SAUR": 1.268370447869171
+  },
+  "elapsed_seconds": 26.584,
+  "runtime_within_10_minutes": true,
+  "reference_sha256": "f4d9fb0324bf91337c2e5b470e0137e632b2fe68d695c9e0c29e804bab1feb9a",
+  "design_sha256": "543534318609e91c1e113b1415e618557bd2ed2ac0a87fa1f619846af787c806",
+  "configuration_sha256": "92db69ac4add349dd84faf9319c5a00dc5c72b6da9a9cdd913cdb51a8f1332ea"
+}
