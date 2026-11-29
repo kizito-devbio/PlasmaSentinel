@@ -1653,3 +1653,77 @@ computer. The independent validation uses the same
 simulation model with a separate stochastic seed.
 Neither experiment constitutes external clinical validation.
 
+
+## Phase 101–102: Input-derived validation and final regression
+
+### Objective
+
+Remove unnecessary benchmark-specific numerical assertions
+while preserving the scientific design, detector thresholds,
+reference accessions, simulation seed and original results.
+
+### Implementation
+
+Five scripts were updated:
+
+- bin/simulate_reads.py
+- bin/prepare_references.py
+- bin/create_ground_truth.py
+- bin/evaluate_detector.py
+- bin/analyse_errors.py
+
+Validation dimensions are now derived from the supplied
+sample design, reference manifests, ground truth and
+simulation summaries.
+
+Undefined evaluation metrics are handled explicitly.
+
+No changes were made to the pathogen detector, statistical
+contamination model, evidence thresholds or simulation
+random-number generation.
+
+### Evaluator regression
+
+All six evaluation outputs were byte-for-byte identical
+to the original validated outputs.
+
+### Final Nextflow execution
+
+- Execution name: soggy_laplace
+- Nextflow version: 26.04.3
+- Workflow revision: be64133089
+- Completed: 2026-11-29 23:55:49 WAT
+- Duration: 3 minutes 8 seconds
+- CPU hours: 0.3
+- Successful tasks: 39/39
+- Execution mode: fresh run without resume
+- Container: published Docker image pinned by digest
+
+Container digest:
+sha256:684c09117cf48856a89e2f459e4a0441683973bc57120b7dfd64a211a96d1fde
+
+### Verification
+
+- Canonical scientific checksums: 10/10 passed.
+- Simulation checksum manifests: identical.
+- Frozen detector checksums: 5/5 passed.
+- Original scientific checksums: 10/10 passed.
+- Detector unit tests: 8/8 passed in 1.16 seconds.
+- Git diff whitespace validation: passed.
+
+Final verification performed on 2026-11-30.
+
+### Interpretation
+
+The refactoring preserved the original benchmark results
+and improved input-derived validation.
+
+These checks establish reproducibility for the defined
+benchmark. They do not establish clinical validity or
+unrestricted scalability to arbitrary organism panels.
+
+The standalone batch scripts retain their original
+benchmark-specific sample identifiers. The primary
+execution interface is the Nextflow workflow.
+
+Computational development is complete.

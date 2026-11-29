@@ -109,7 +109,8 @@ class ReferenceSampler:
                         (identifier, start, end)
                     )
 
-        assert len(self.regions) == 8
+        if not self.regions:
+            raise ValueError("No usable reference regions found")
 
     def sample(self, code, length, rng):
 
@@ -382,7 +383,12 @@ def main():
 
     design = read_tsv(args.design)
 
-    assert len(design) == 7
+    if not design:
+        raise ValueError("Simulation design is empty")
+
+    sample_ids = [row["sample_id"] for row in design]
+    if len(sample_ids) != len(set(sample_ids)):
+        raise ValueError("Duplicate sample identifiers")
 
     seed = int(config["seed"])
 
@@ -703,8 +709,8 @@ def main():
         "seed": seed,
         "numpy_version": np.__version__,
         "samples": len(summaries),
-        "primary_fastq_files": 7,
-        "counterfactual_fastq_files": 7,
+        "primary_fastq_files": len(summaries),
+        "counterfactual_fastq_files": len(summaries),
         "total_reads_per_dataset": sum(
             row["total_reads"] for row in summaries
         ),

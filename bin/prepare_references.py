@@ -78,8 +78,8 @@ def main():
         "assets/host_reference_manifest.tsv"
     )
 
-    assert len(bacterial) == 10
-    assert len(host) == 1
+    assert bacterial, "Empty bacterial reference manifest"
+    assert host, "Empty host reference manifest"
 
     paths = {
         "simulation": OUTDIR / "simulation.fasta",
@@ -208,8 +208,23 @@ def main():
         for x in identifiers["simulation"]
     )
 
-    assert totals["simulation"]["bases"] == 82388241
-    assert totals["detection"]["bases"] == 81519986
+    for database in paths:
+        selected = [
+            row for row in bacterial + host
+            if row["usage"] in (database, "both")
+        ]
+
+        expected_bases = sum(
+            int(row["genome_size_bp"]) for row in selected
+        )
+
+        expected_sequences = sum(
+            int(row["sequence_count"]) for row in selected
+        )
+
+        assert expected_bases > 0
+        assert totals[database]["bases"] == expected_bases
+        assert totals[database]["sequences"] == expected_sequences
 
     manifest = OUTDIR / "sequence_manifest.tsv"
 

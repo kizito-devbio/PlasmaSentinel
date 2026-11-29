@@ -125,15 +125,26 @@ def main():
                     accession_map[code],
             })
 
-    assert len(rows) == 56
+    assert design, "Empty benchmark design"
+    sample_ids = [sample["sample_id"] for sample in design]
+    assert len(sample_ids) == len(set(sample_ids))
+    assert len(rows) == len(design) * len(ORGANISMS)
 
     targets = [
         row for row in rows
         if row["diagnostic_target"]
     ]
 
-    assert len(targets) == 21
-    assert sum(r["true_infection"] for r in targets) == 3
+    assert len(targets) == len(design) * len(TARGETS)
+    expected_positives = sum(
+        sample["infection_target"] != "NONE"
+        for sample in design
+    )
+
+    positive_labels = sum(r["true_infection"] for r in targets)
+    negative_labels = len(targets) - positive_labels
+
+    assert positive_labels == expected_positives
 
     assert all(
         not r["template_present"]
@@ -155,8 +166,8 @@ def main():
 
     print("Ground truth records:", len(rows))
     print("Diagnostic decisions:", len(targets))
-    print("Positive labels:", 3)
-    print("Negative labels:", 18)
+    print("Positive labels:", positive_labels)
+    print("Negative labels:", negative_labels)
     print("PASS: Enhanced presimulation ground truth.")
 
 

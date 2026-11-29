@@ -96,7 +96,8 @@ def run(args):
 
     samples = {r["sample_id"] for r in sample_summary}
 
-    assert len(samples) == 7
+    assert samples, "Empty sample summary"
+    assert len(samples) == len(sample_summary)
 
     assert len(provenance) == sum(
         int(r["total_reads"]) for r in sample_summary
@@ -481,7 +482,12 @@ def run(args):
             "interpretation": interpretation,
         })
 
-    assert len(infection_rows) == 3
+    expected_infections = sum(
+        row["infection_target"] != "NONE"
+        for row in sample_summary
+    )
+
+    assert len(infection_rows) == expected_infections
 
     write_tsv(
         outdir / "infection_failure_analysis.tsv",

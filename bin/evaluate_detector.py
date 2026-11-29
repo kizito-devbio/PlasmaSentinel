@@ -75,6 +75,10 @@ def exact_interval(successes, total, alpha=0.05):
     return lower, upper
 
 
+def format_metric(value):
+    return "NA" if value is None else f"{value:.4f}"
+
+
 def calculate_metrics(records):
     tp = sum(
         r["truth"] == 1 and r["prediction"] == 1
@@ -184,11 +188,24 @@ def run(args):
 
         truth[key] = row
 
-    assert len(truth) == 21
-    assert sum(
-        int(r["true_infection"])
-        for r in truth.values()
-    ) == 3
+    assert truth, "No diagnostic ground-truth records"
+
+    patient_truth = {
+        key: row for key, row in truth.items()
+        if row["sample_type"] != "blank"
+    }
+
+    blank_truth = {
+        key: row for key, row in truth.items()
+        if row["sample_type"] == "blank"
+    }
+
+    positive_pairs = sum(
+        int(row["true_infection"])
+        for row in patient_truth.values()
+    )
+
+    negative_pairs = len(patient_truth) - positive_pairs
 
     seen = set()
     evaluated = []
@@ -269,15 +286,20 @@ def run(args):
                 ],
             })
 
-    assert len(predictions) == 42
-    assert len(blank_qc) == 6
-    assert len(evaluated) == 108
+    n_datasets = len({r["dataset"] for r in predictions})
+
+    assert n_datasets > 0
+    assert len(predictions) == len(truth) * n_datasets
+    assert len(blank_qc) == len(blank_truth) * n_datasets
+    assert len(evaluated) == (
+        len(patient_truth) * n_datasets * len(METHODS)
+    )
 
     datasets = sorted({
         r["dataset"] for r in predictions
     })
 
-    assert datasets == ["benchmark", "counterfactual"]
+    assert datasets, "No prediction datasets"
 
     for dataset in datasets:
         observed_keys = {
@@ -299,8 +321,8 @@ def run(args):
 
     for (dataset, method), records in sorted(grouped.items()):
 
-        assert len(records) == 18
-        assert sum(r["truth"] for r in records) == 3
+        assert len(records) == len(patient_truth)
+        assert sum(r["truth"] for r in records) == positive_pairs
 
         metrics.append({
             "dataset": dataset,
@@ -325,7 +347,9 @@ def run(args):
 
         dataset, method, species = key
 
-        assert len(records) == 6
+        assert len(records) == sum(
+            code == species for _, code in patient_truth
+        )
 
         species_metrics.append({
             "dataset": dataset,
@@ -358,10 +382,10 @@ def run(args):
         "prediction_sha256": sha256(args.predictions),
         "ground_truth_sha256": sha256(args.truth),
         "ground_truth_diagnostic_pairs": len(truth),
-        "patient_pairs_per_dataset": 18,
-        "positive_pairs_per_dataset": 3,
-        "negative_pairs_per_dataset": 15,
-        "blank_pairs_per_dataset": 3,
+        "patient_pairs_per_dataset": len(patient_truth),
+        "positive_pairs_per_dataset": positive_pairs,
+        "negative_pairs_per_dataset": negative_pairs,
+        "blank_pairs_per_dataset": len(blank_truth),
         "evaluated_method_pair_records": len(evaluated),
         "metric_rows": len(metrics),
         "species_metric_rows": len(species_metrics),
@@ -392,11 +416,11 @@ def run(args):
             f'TN={row["TN"]}',
             f'FP={row["FP"]}',
             f'FN={row["FN"]}',
-            f'Sensitivity={row["sensitivity"]:.4f}',
-            f'Specificity={row["specificity"]:.4f}',
-            f'PPV={row["PPV"]:.4f}',
-            f'F1={row["F1"]:.4f}',
-            f'MCC={row["MCC"]:.4f}',
+            f'Sensitivity={format_metric(row["sensitivity"])}',
+            f'Specificity={format_metric(row["specificity"])}',
+            f'PPV={format_metric(row["PPV"])}',
+            f'F1={format_metric(row["F1"])}',
+            f'MCC={format_metric(row["MCC"])}',
         )
 
     print()
