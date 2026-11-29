@@ -1,0 +1,34 @@
+{
+  "diagnostic_targets": [
+    "SAUR",
+    "KPNE",
+    "PAER"
+  ],
+  "alignment": {
+    "preset": "map-ont",
+    "threads": 4,
+    "secondary_alignments": true,
+    "maximum_secondary_alignments": 20,
+    "secondary_score_ratio": 0.5
+  },
+  "evidence_filter": {
+    "minimum_mapping_quality": 20,
+    "minimum_alignment_identity": 0.80,
+    "minimum_query_coverage": 0.70,
+    "minimum_aligned_query_bases": 300,
+    "minimum_relative_species_score_margin": 0.05,
+    "minimum_supporting_reads": 3,
+    "minimum_distinct_genomic_windows": 2,
+    "genomic_window_size_bp": 10000
+  },
+  "contamination_model": {
+    "prior_gamma_shape": 0.5,
+    "prior_gamma_rate": 0.5,
+    "blank_sample_id": "B01",
+    "blank_exposure": 1.0,
+    "sample_exposure": 1.0,
+    "familywise_alpha": 0.05,
+    "multiple_testing_method": "bonferroni",
+    "number_of_targets_per_sample": 3
+  }
+}

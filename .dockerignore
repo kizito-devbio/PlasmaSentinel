@@ -1,0 +1,10 @@
+.git
+.nextflow*
+work
+references
+data
+results
+logs
+submission
+__pycache__
+*.pyc

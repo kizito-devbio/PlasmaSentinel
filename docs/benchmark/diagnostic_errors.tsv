@@ -1,0 +1,11 @@
+dataset	sample_id	sample_type	species	copies_per_ml	method	truth	prediction	outcome	raw_primary_reads	qualified_reads	distinct_genomic_windows	genome_breadth	predictive_tail_probability
+benchmark	N01	negative	SAUR	0	M1	0	1	FP	1	1	1	0.00046921157617170174	0.22540333075851665
+benchmark	N03	negative	SAUR	0	M1	0	1	FP	1	0	0	0.0	1.0
+benchmark	P03	positive	PAER	10	M1	1	0	FN	0	0	0	0.0	1.0
+benchmark	P03	positive	PAER	10	M2	1	0	FN	0	0	0	0.0	1.0
+benchmark	P03	positive	PAER	10	M3	1	0	FN	0	0	0	0.0	1.0
+counterfactual	N01	negative	SAUR	0	M1	0	1	FP	1	1	1	0.00046921157617170174	0.22540333075851665
+counterfactual	N03	negative	SAUR	0	M1	0	1	FP	1	0	0	0.0	1.0
+counterfactual	P03	positive	PAER	10	M1	1	0	FN	0	0	0	0.0	1.0
+counterfactual	P03	positive	PAER	10	M2	1	0	FN	0	0	0	0.0	1.0
+counterfactual	P03	positive	PAER	10	M3	1	0	FN	0	0	0	0.0	1.0

@@ -1,0 +1,25 @@
+Figure 1. Diagnostic performance, load-dependent molecular
+recovery and sequencing-error effects in the PlasmaSentinel
+seven-sample benchmark.
+
+(A) Sensitivity, specificity and positive predictive value
+(PPV) for the naive alignment baseline (M1), genomic
+evidence-filtered detector (M2), and contamination-aware
+statistical detector (M3). Performance was evaluated across
+18 patient-pathogen pairs, excluding the extraction blank.
+
+(B) Expected and realised infection-derived read counts
+across three pathogen concentrations. The lowest-load
+Pseudomonas aeruginosa sample experienced molecular recovery
+dropout, resulting in zero infection-derived reads.
+
+(C) Qualified infection-derived reads obtained from matched
+error-free and ONT-like sequencing conditions. Sequencing
+errors changed individual read qualification outcomes but
+did not change the final diagnostic calls.
+
+Panels B and C use a symmetrical logarithmic scale with a
+linear region between zero and one read, allowing zero
+counts and large differences in read abundance to be
+displayed together. Numerical annotations indicate the
+original untransformed values.

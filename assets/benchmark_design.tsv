@@ -1,0 +1,8 @@
+sample_id	sample_type	infection_target	infection_copies_per_ml	expected_host_reads	expected_sepi_reads	expected_sarg_reads	expected_kvar_reads
+P01	positive	SAUR	10000	12000	8	0	0
+P02	positive	KPNE	1000	15000	0	0	20
+P03	positive	PAER	10	18000	0	0	0
+N01	negative	NONE	0	14000	15	0	0
+N02	negative	NONE	0	16000	0	20	25
+N03	negative	NONE	0	13000	5	0	0
+B01	blank	NONE	0	0	0	0	0

@@ -1,0 +1,36 @@
+{
+  "seed": 308859,
+  "plasma_volume_ml": 1.0,
+  "molecular_recovery_efficiency": 0.20,
+  "sequenced_fragments_per_genome_equivalent": 0.5,
+  "fragment_length_min_bp": 500,
+  "fragment_length_max_bp": 10000,
+  "fragment_length_median_bp": 1900,
+  "fragment_length_log_sigma": 0.7,
+  "mean_error_rate": 0.08,
+  "error_rate_beta_concentration": 80,
+  "substitution_fraction": 0.35,
+  "insertion_fraction": 0.25,
+  "deletion_fraction": 0.40,
+  "homopolymer_min_run": 4,
+  "homopolymer_indel_weight": 2.0,
+  "reagent_contamination": {
+    "RPIC": {
+      "expected_batch_reads": 12,
+      "gamma_shape": 8
+    },
+    "SAUR": {
+      "expected_batch_reads": 2,
+      "gamma_shape": 4
+    }
+  },
+  "sample_contamination_exposure": {
+    "P01": 1.0,
+    "P02": 1.0,
+    "P03": 1.0,
+    "N01": 1.0,
+    "N02": 1.0,
+    "N03": 3.0,
+    "B01": 1.0
+  }
+}

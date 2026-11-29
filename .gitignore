@@ -1,0 +1,43 @@
+# Nextflow execution files
+.nextflow/
+.nextflow.log*
+work/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated datasets and reference databases
+data/
+references/
+
+# Generated analysis outputs
+results/
+results_nextflow/
+
+# Local execution logs
+logs/
+
+# Submission artifacts
+submission/
+
+# Temporary test outputs
+tests/outputs/
+
+# Superseded development files
+*.original
+*.original.yml
+*.initial.tsv
+*.initial.sha256
+assets/conda-linux-64.raw.txt
+
+# Local environment and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Operating system files
+.DS_Store
+Thumbs.db

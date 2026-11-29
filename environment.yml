@@ -1,0 +1,17 @@
+name: plasmasentinel
+
+channels:
+  - conda-forge
+  - bioconda
+
+dependencies:
+  - python=3.11
+  - numpy=1.26.4
+  - scipy=1.13.1
+  - pandas=2.2.2
+  - biopython=1.84
+  - matplotlib-base=3.9.2
+  - scikit-learn=1.5.2
+  - minimap2=2.28
+  - samtools=1.20
+  - pytest=8.3.3
