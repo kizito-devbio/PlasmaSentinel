@@ -1,0 +1,124 @@
+[33mNextflow 26.10.7 is available - Please consider updating your version to it(B[m
+
+ N E X T F L O W   ~  version 26.04.3
+
+Launching `main.nf` [naughty_bell] revision: be64133089
+
+[-        ] SIM…UIRE_REFERENCES -
+[-        ] SIM…PARE_REFERENCES -
+
+[-        ] SIM…UIRE_REFERENCES -
+[-        ] SIM…PARE_REFERENCES -
+[-        ] SIM…TE_GROUND_TRUTH -
+[-        ] SIM…:SIMULATE_READS -
+[-        ] DET…ION:BUILD_INDEX -
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+
+[-        ] SIM…UIRE_REFERENCES -
+[-        ] SIM…PARE_REFERENCES -
+[-        ] SIM…TE_GROUND_TRUTH -
+[-        ] SIM…:SIMULATE_READS -
+[-        ] DET…ION:BUILD_INDEX -
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+
+[a9/70ebfc] SIM…efseq_download) | 1 of 1, cached: 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1, cached: 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1, cached: 1 ✔
+[-        ] SIM…:SIMULATE_READS -
+[83/709188] DET…eference_index) | 1 of 1, cached: 1 ✔
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+
+[a9/70ebfc] SIM…efseq_download) | 1 of 1, cached: 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1, cached: 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1, cached: 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1, cached: 1 ✔
+[83/709188] DET…eference_index) | 1 of 1, cached: 1 ✔
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+
+[a9/70ebfc] SIM…efseq_download) | 1 of 1, cached: 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1, cached: 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1, cached: 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1, cached: 1 ✔
+[83/709188] DET…eference_index) | 1 of 1, cached: 1 ✔
+[7a/ba6dfd] DET…terfactual:P03) | 14 of 14, cached: 14 ✔
+[40/01d2ad] DET…terfactual:P03) | 14 of 14, cached: 14 ✔
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+
+executor >  local (1)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1, cached: 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1, cached: 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1, cached: 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1, cached: 1 ✔
+[83/709188] DET…eference_index) | 1 of 1, cached: 1 ✔
+[7a/ba6dfd] DET…terfactual:P03) | 14 of 14, cached: 14 ✔
+[40/01d2ad] DET…terfactual:P03) | 14 of 14, cached: 14 ✔
+[f6/84ee4b] DET…re_aggregation) | 1 of 1, cached: 1 ✔
+[40/a0fe83] DET…ware_inference) | 1 of 1, cached: 1 ✔
+[77/f8451d] EVA…ic_performance) | 1 of 1, cached: 1 ✔
+[d3/4b38d7] EVA…or_attribution) | 1 of 1, cached: 1 ✔
+[a4/eadaa8] EVA…_visualisation) | 0 of 1
+
+executor >  local (1)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1, cached: 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1, cached: 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1, cached: 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1, cached: 1 ✔
+[83/709188] DET…eference_index) | 1 of 1, cached: 1 ✔
+[7a/ba6dfd] DET…terfactual:P03) | 14 of 14, cached: 14 ✔
+[40/01d2ad] DET…terfactual:P03) | 14 of 14, cached: 14 ✔
+[f6/84ee4b] DET…re_aggregation) | 1 of 1, cached: 1 ✔
+[40/a0fe83] DET…ware_inference) | 1 of 1, cached: 1 ✔
+[77/f8451d] EVA…ic_performance) | 1 of 1, cached: 1 ✔
+[d3/4b38d7] EVA…or_attribution) | 1 of 1, cached: 1 ✔
+[a4/eadaa8] EVA…_visualisation) | 1 of 1 ✔
+
+	Command being timed: "nextflow run main.nf -profile docker --simulation_config /home/kizito/projects/PlasmaSentinel/docs/validation/simulation_parameters.json --detector_config /home/kizito/projects/PlasmaSentinel/conf/detector_parameters.json --outdir /home/kizito/projects/PlasmaSentinel/results_nextflow/heldout_validation --container kizitodevbio/plasmasentinel@sha256:684c09117cf48856a89e2f459e4a0441683973bc57120b7dfd64a211a96d1fde --verify false -resume"
+	User time (seconds): 30.78
+	System time (seconds): 4.04
+	Percent of CPU this job got: 299%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 508608
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 6
+	Minor (reclaiming a frame) page faults: 173771
+	Voluntary context switches: 76383
+	Involuntary context switches: 997
+	Swaps: 0
+	File system inputs: 544
+	File system outputs: 4944
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

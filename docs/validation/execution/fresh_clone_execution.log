@@ -1,0 +1,998 @@
+[33mNextflow 26.10.7 is available - Please consider updating your version to it(B[m
+
+ N E X T F L O W   ~  version 26.04.3
+
+Launching `main.nf` [elated_linnaeus] revision: 4028204baa
+
+[-        ] SIM…UIRE_REFERENCES -
+[-        ] SIM…PARE_REFERENCES -
+[-        ] SIM…TE_GROUND_TRUTH -
+[-        ] SIM…:SIMULATE_READS -
+[-        ] DET…ION:BUILD_INDEX -
+
+[-        ] SIM…UIRE_REFERENCES -
+[-        ] SIM…PARE_REFERENCES -
+[-        ] SIM…TE_GROUND_TRUTH -
+[-        ] SIM…:SIMULATE_READS -
+[-        ] DET…ION:BUILD_INDEX -
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+[-        ] SIM…UIRE_REFERENCES | 0 of 1
+[-        ] SIM…PARE_REFERENCES -
+[-        ] SIM…TE_GROUND_TRUTH -
+[-        ] SIM…:SIMULATE_READS -
+[-        ] DET…ION:BUILD_INDEX -
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (1)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 0 of 1
+[-        ] SIM…PARE_REFERENCES -
+[-        ] SIM…TE_GROUND_TRUTH -
+[-        ] SIM…:SIMULATE_READS -
+[-        ] DET…ION:BUILD_INDEX -
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (2)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 0 of 1 ✔
+[-        ] SIM…PARE_REFERENCES | 0 of 1
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 0 of 1
+[-        ] SIM…:SIMULATE_READS -
+[-        ] DET…ION:BUILD_INDEX -
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (3)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 0 of 1
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 0 of 1
+[-        ] SIM…:SIMULATE_READS -
+[-        ] DET…ION:BUILD_INDEX -
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (3)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 0 of 1
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[-        ] SIM…:SIMULATE_READS -
+[-        ] DET…ION:BUILD_INDEX -
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (5)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 0 of 1
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 0 of 1
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (5)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 0 of 1
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 0 of 1
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (5)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 0 of 1
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (5)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (7)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/70/b15e0a44ad7f8776d8d79e197647d670/b15e0a] DET…(benchmark:P01) | 0 of 14
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (8)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/70/b15e0a44ad7f8776d8d79e197647d670/b15e0a] DET…(benchmark:P01) | 1 of 14
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (8)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/70/b15e0a44ad7f8776d8d79e197647d670/b15e0a] DET…(benchmark:P01) | 1 of 14
+[-        ] DET…XTRACT_FEATURES | 0 of 1
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (10)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/4a/cbeba32672956cb0b3d81c1d60c8d94a/cbeba3] DET…terfactual:N03) | 2 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/26/f601ea3dfe1b0b51256fd530310efd26/f601ea] DET…(benchmark:P01) | 0 of 2
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (10)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/4a/cbeba32672956cb0b3d81c1d60c8d94a/cbeba3] DET…terfactual:N03) | 2 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/26/f601ea3dfe1b0b51256fd530310efd26/f601ea] DET…(benchmark:P01) | 0 of 2
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (11)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/4a/cbeba32672956cb0b3d81c1d60c8d94a/cbeba3] DET…terfactual:N03) | 2 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/72/58dd9be6f2daeb4950cd5427ba119072/58dd9b] DET…(benchmark:P02) | 0 of 2
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (11)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/4a/cbeba32672956cb0b3d81c1d60c8d94a/cbeba3] DET…terfactual:N03) | 2 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/72/58dd9be6f2daeb4950cd5427ba119072/58dd9b] DET…(benchmark:P02) | 0 of 2
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (11)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/4a/cbeba32672956cb0b3d81c1d60c8d94a/cbeba3] DET…terfactual:N03) | 2 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/26/f601ea3dfe1b0b51256fd530310efd26/f601ea] DET…(benchmark:P01) | 1 of 2
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (11)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/4a/cbeba32672956cb0b3d81c1d60c8d94a/cbeba3] DET…terfactual:N03) | 2 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/72/58dd9be6f2daeb4950cd5427ba119072/58dd9b] DET…(benchmark:P02) | 2 of 2
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (12)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/73/1b5729ed0d35224ea686fad68d965473/1b5729] DET…terfactual:P03) | 3 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/72/58dd9be6f2daeb4950cd5427ba119072/58dd9b] DET…(benchmark:P02) | 2 of 3
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (12)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/73/1b5729ed0d35224ea686fad68d965473/1b5729] DET…terfactual:P03) | 3 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/72/58dd9be6f2daeb4950cd5427ba119072/58dd9b] DET…(benchmark:P02) | 2 of 3
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (14)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/19/cd0f31dbf6da20aaabe6413c0bb23d19/cd0f31] DET…(benchmark:P03) | 4 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/b8/326b8748f74a8e0cd2a1ece8cd3656b8/326b87] DET…(benchmark:N01) | 2 of 4
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (14)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/19/cd0f31dbf6da20aaabe6413c0bb23d19/cd0f31] DET…(benchmark:P03) | 4 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/b8/326b8748f74a8e0cd2a1ece8cd3656b8/326b87] DET…(benchmark:N01) | 2 of 4
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (15)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/19/cd0f31dbf6da20aaabe6413c0bb23d19/cd0f31] DET…(benchmark:P03) | 4 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/44/8c83b97f6980de15dc2f7f8bab419244/8c83b9] DET…terfactual:N03) | 2 of 4
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (15)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/19/cd0f31dbf6da20aaabe6413c0bb23d19/cd0f31] DET…(benchmark:P03) | 4 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/44/8c83b97f6980de15dc2f7f8bab419244/8c83b9] DET…terfactual:N03) | 2 of 4
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (15)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/19/cd0f31dbf6da20aaabe6413c0bb23d19/cd0f31] DET…(benchmark:P03) | 4 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/b8/326b8748f74a8e0cd2a1ece8cd3656b8/326b87] DET…(benchmark:N01) | 3 of 4
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (15)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/19/cd0f31dbf6da20aaabe6413c0bb23d19/cd0f31] DET…(benchmark:P03) | 4 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/44/8c83b97f6980de15dc2f7f8bab419244/8c83b9] DET…terfactual:N03) | 4 of 4
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (16)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/d2/e6799d60a9f0e50c0d8ffdde7f3da6d2/e6799d] DET…terfactual:P01) | 5 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/44/8c83b97f6980de15dc2f7f8bab419244/8c83b9] DET…terfactual:N03) | 4 of 5
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (16)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/d2/e6799d60a9f0e50c0d8ffdde7f3da6d2/e6799d] DET…terfactual:P01) | 5 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/44/8c83b97f6980de15dc2f7f8bab419244/8c83b9] DET…terfactual:N03) | 4 of 5
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (18)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/48/977b16f8d685d5d9f91468017334c448/977b16] DET…(benchmark:N03) | 6 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/2a/239d8053670c84206f70a97b524c452a/239d80] DET…terfactual:P03) | 4 of 6
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (19)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/48/977b16f8d685d5d9f91468017334c448/977b16] DET…(benchmark:N03) | 6 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/0d/42fc0f1a019f82d7d5a4bc51415a420d/42fc0f] DET…(benchmark:P03) | 4 of 6
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (19)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/48/977b16f8d685d5d9f91468017334c448/977b16] DET…(benchmark:N03) | 6 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/2a/239d8053670c84206f70a97b524c452a/239d80] DET…terfactual:P03) | 5 of 6
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (19)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/48/977b16f8d685d5d9f91468017334c448/977b16] DET…(benchmark:N03) | 6 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/0d/42fc0f1a019f82d7d5a4bc51415a420d/42fc0f] DET…(benchmark:P03) | 6 of 6
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (20)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/b2/16c1ffc12b2ecdaafdfff567b5f607b2/16c1ff] DET…terfactual:N02) | 7 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/0d/42fc0f1a019f82d7d5a4bc51415a420d/42fc0f] DET…(benchmark:P03) | 6 of 7
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (22)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f9/92202d6061026004200e873b7dd341f9/92202d] DET…(benchmark:N02) | 8 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/b2/8a87b11aa1c83ef29d4429609ed00cb2/8a87b1] DET…(benchmark:N03) | 6 of 8
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (23)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f9/92202d6061026004200e873b7dd341f9/92202d] DET…(benchmark:N02) | 8 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/ba/02c2ee4bd1dcdf88e863854164f9e4ba/02c2ee] DET…terfactual:P01) | 6 of 8
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (23)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f9/92202d6061026004200e873b7dd341f9/92202d] DET…(benchmark:N02) | 8 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/b2/8a87b11aa1c83ef29d4429609ed00cb2/8a87b1] DET…(benchmark:N03) | 7 of 8
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (23)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f9/92202d6061026004200e873b7dd341f9/92202d] DET…(benchmark:N02) | 8 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/ba/02c2ee4bd1dcdf88e863854164f9e4ba/02c2ee] DET…terfactual:P01) | 8 of 8
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (24)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/e9/7a46eda699bc761b94d02b6e8d7133e9/7a46ed] DET…terfactual:P02) | 9 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/ba/02c2ee4bd1dcdf88e863854164f9e4ba/02c2ee] DET…terfactual:P01) | 8 of 9
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (26)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/b2/16c1ffc12b2ecdaafdfff567b5f607b2/16c1ff] DET…terfactual:N02) | 10 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/65/b441c753a4e0cb988b9114eaa29db565/b441c7] DET…(benchmark:N02) | 8 of 9
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (26)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/b2/16c1ffc12b2ecdaafdfff567b5f607b2/16c1ff] DET…terfactual:N02) | 10 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/65/b441c753a4e0cb988b9114eaa29db565/b441c7] DET…(benchmark:N02) | 8 of 10
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (27)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/b2/16c1ffc12b2ecdaafdfff567b5f607b2/16c1ff] DET…terfactual:N02) | 10 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/81/f5e42451199afcf063fac607d5ed1681/f5e424] DET…terfactual:N02) | 8 of 10
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (27)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/b2/16c1ffc12b2ecdaafdfff567b5f607b2/16c1ff] DET…terfactual:N02) | 10 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/81/f5e42451199afcf063fac607d5ed1681/f5e424] DET…terfactual:N02) | 8 of 10
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (27)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/b2/16c1ffc12b2ecdaafdfff567b5f607b2/16c1ff] DET…terfactual:N02) | 10 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/65/b441c753a4e0cb988b9114eaa29db565/b441c7] DET…(benchmark:N02) | 9 of 10
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (28)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/33/62a5641949ad4f1b9f306251d1cda133/62a564] DET…terfactual:N01) | 11 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/65/b441c753a4e0cb988b9114eaa29db565/b441c7] DET…(benchmark:N02) | 9 of 11
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (29)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/33/62a5641949ad4f1b9f306251d1cda133/62a564] DET…terfactual:N01) | 11 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/86/8288a52d067f7f77feba160fc3baff86/8288a5] DET…terfactual:B01) | 10 of 11
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (29)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/33/62a5641949ad4f1b9f306251d1cda133/62a564] DET…terfactual:N01) | 11 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/86/8288a52d067f7f77feba160fc3baff86/8288a5] DET…terfactual:B01) | 11 of 11
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (31)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/cc/638c35907423f1a18604f85e9e02b4cc/638c35] DET…(benchmark:B01) | 12 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f8/70ebbcf2ee70c189e8de07f82e903af8/70ebbc] DET…terfactual:P02) | 11 of 12
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (32)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/33/62a5641949ad4f1b9f306251d1cda133/62a564] DET…terfactual:N01) | 13 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/5e/820d32c92ce0ffe56acd8f475cf3955e/820d32] DET…terfactual:N01) | 11 of 13
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (32)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/33/62a5641949ad4f1b9f306251d1cda133/62a564] DET…terfactual:N01) | 13 of 14
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f8/70ebbcf2ee70c189e8de07f82e903af8/70ebbc] DET…terfactual:P02) | 12 of 13
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (32)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/cc/638c35907423f1a18604f85e9e02b4cc/638c35] DET…(benchmark:B01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f8/70ebbcf2ee70c189e8de07f82e903af8/70ebbc] DET…terfactual:P02) | 12 of 14
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (33)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/cc/638c35907423f1a18604f85e9e02b4cc/638c35] DET…(benchmark:B01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/6b/bac71855489f3bcbf45913788149d56b/bac718] DET…(benchmark:B01) | 12 of 14
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (33)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/cc/638c35907423f1a18604f85e9e02b4cc/638c35] DET…(benchmark:B01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/6b/bac71855489f3bcbf45913788149d56b/bac718] DET…(benchmark:B01) | 13 of 14
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (34)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/cc/638c35907423f1a18604f85e9e02b4cc/638c35] DET…(benchmark:B01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/5e/820d32c92ce0ffe56acd8f475cf3955e/820d32] DET…terfactual:N01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/56e80dc51cccb7b02eb1a8513c0a6a9c/56e80d] DET…re_aggregation) | 0 of 1
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (35)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/cc/638c35907423f1a18604f85e9e02b4cc/638c35] DET…(benchmark:B01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/5e/820d32c92ce0ffe56acd8f475cf3955e/820d32] DET…terfactual:N01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/56e80dc51cccb7b02eb1a8513c0a6a9c/56e80d] DET…re_aggregation) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f3/a317e7d1ba9317a4b379fd0330a873f3/a317e7] DET…ware_inference) | 0 of 1
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (36)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/cc/638c35907423f1a18604f85e9e02b4cc/638c35] DET…(benchmark:B01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/5e/820d32c92ce0ffe56acd8f475cf3955e/820d32] DET…terfactual:N01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/56e80dc51cccb7b02eb1a8513c0a6a9c/56e80d] DET…re_aggregation) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f3/a317e7d1ba9317a4b379fd0330a873f3/a317e7] DET…ware_inference) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/85/64f40923a23189e339e66c189f345385/64f409] EVA…ic_performance) | 0 of 1
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (36)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/cc/638c35907423f1a18604f85e9e02b4cc/638c35] DET…(benchmark:B01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/5e/820d32c92ce0ffe56acd8f475cf3955e/820d32] DET…terfactual:N01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/56e80dc51cccb7b02eb1a8513c0a6a9c/56e80d] DET…re_aggregation) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f3/a317e7d1ba9317a4b379fd0330a873f3/a317e7] DET…ware_inference) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/85/64f40923a23189e339e66c189f345385/64f409] EVA…ic_performance) | 0 of 1
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (37)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/cc/638c35907423f1a18604f85e9e02b4cc/638c35] DET…(benchmark:B01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/5e/820d32c92ce0ffe56acd8f475cf3955e/820d32] DET…terfactual:N01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/56e80dc51cccb7b02eb1a8513c0a6a9c/56e80d] DET…re_aggregation) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f3/a317e7d1ba9317a4b379fd0330a873f3/a317e7] DET…ware_inference) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/85/64f40923a23189e339e66c189f345385/64f409] EVA…ic_performance) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/fc/a98d769345c2f64d51821da97b5377fc/a98d76] EVA…or_attribution) | 0 of 1
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (37)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/cc/638c35907423f1a18604f85e9e02b4cc/638c35] DET…(benchmark:B01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/5e/820d32c92ce0ffe56acd8f475cf3955e/820d32] DET…terfactual:N01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/56e80dc51cccb7b02eb1a8513c0a6a9c/56e80d] DET…re_aggregation) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f3/a317e7d1ba9317a4b379fd0330a873f3/a317e7] DET…ware_inference) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/85/64f40923a23189e339e66c189f345385/64f409] EVA…ic_performance) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/fc/a98d769345c2f64d51821da97b5377fc/a98d76] EVA…or_attribution) | 0 of 1
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (38)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/cc/638c35907423f1a18604f85e9e02b4cc/638c35] DET…(benchmark:B01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/5e/820d32c92ce0ffe56acd8f475cf3955e/820d32] DET…terfactual:N01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/56e80dc51cccb7b02eb1a8513c0a6a9c/56e80d] DET…re_aggregation) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f3/a317e7d1ba9317a4b379fd0330a873f3/a317e7] DET…ware_inference) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/85/64f40923a23189e339e66c189f345385/64f409] EVA…ic_performance) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/fc/a98d769345c2f64d51821da97b5377fc/a98d76] EVA…or_attribution) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/cf/9b1b213d54e94d409fdb9e6fd8f0e0cf/9b1b21] EVA…_visualisation) | 0 of 1
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (39)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/cc/638c35907423f1a18604f85e9e02b4cc/638c35] DET…(benchmark:B01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/5e/820d32c92ce0ffe56acd8f475cf3955e/820d32] DET…terfactual:N01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/56e80dc51cccb7b02eb1a8513c0a6a9c/56e80d] DET…re_aggregation) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f3/a317e7d1ba9317a4b379fd0330a873f3/a317e7] DET…ware_inference) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/85/64f40923a23189e339e66c189f345385/64f409] EVA…ic_performance) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/fc/a98d769345c2f64d51821da97b5377fc/a98d76] EVA…or_attribution) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/cf/9b1b213d54e94d409fdb9e6fd8f0e0cf/9b1b21] EVA…_visualisation) | 0 of 1
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/11/ddde0ed0c528ac5575c6fd51dab48f11/ddde0e] VER…ion_validation) | 0 of 1
+
+executor >  local (39)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/cc/638c35907423f1a18604f85e9e02b4cc/638c35] DET…(benchmark:B01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/5e/820d32c92ce0ffe56acd8f475cf3955e/820d32] DET…terfactual:N01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/56e80dc51cccb7b02eb1a8513c0a6a9c/56e80d] DET…re_aggregation) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f3/a317e7d1ba9317a4b379fd0330a873f3/a317e7] DET…ware_inference) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/85/64f40923a23189e339e66c189f345385/64f409] EVA…ic_performance) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/fc/a98d769345c2f64d51821da97b5377fc/a98d76] EVA…or_attribution) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/cf/9b1b213d54e94d409fdb9e6fd8f0e0cf/9b1b21] EVA…_visualisation) | 0 of 1
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/11/ddde0ed0c528ac5575c6fd51dab48f11/ddde0e] VER…ion_validation) | 1 of 1 ✔
+
+executor >  local (39)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/cc/638c35907423f1a18604f85e9e02b4cc/638c35] DET…(benchmark:B01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/5e/820d32c92ce0ffe56acd8f475cf3955e/820d32] DET…terfactual:N01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/56e80dc51cccb7b02eb1a8513c0a6a9c/56e80d] DET…re_aggregation) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f3/a317e7d1ba9317a4b379fd0330a873f3/a317e7] DET…ware_inference) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/85/64f40923a23189e339e66c189f345385/64f409] EVA…ic_performance) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/fc/a98d769345c2f64d51821da97b5377fc/a98d76] EVA…or_attribution) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/cf/9b1b213d54e94d409fdb9e6fd8f0e0cf/9b1b21] EVA…_visualisation) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/11/ddde0ed0c528ac5575c6fd51dab48f11/ddde0e] VER…ion_validation) | 1 of 1 ✔
+
+executor >  local (39)
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/7f/dc0ca601181c2eaaff64a44a2866347f/dc0ca6] SIM…efseq_download) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/15/961d5dfa2d9f7edf9eede2498ada6d15/961d5d] SIM…ence_databases) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/08ffa10ad3f7f84d4b59c723f34c799c/08ffa1] SIM…ulation_design) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f1/05a293fe512cfb8b5af8ad1f895cb7f1/05a293] SIM…read_benchmark) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/3a/5a507705993c609480cae9fd27ca493a/5a5077] DET…eference_index) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/cc/638c35907423f1a18604f85e9e02b4cc/638c35] DET…(benchmark:B01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/5e/820d32c92ce0ffe56acd8f475cf3955e/820d32] DET…terfactual:N01) | 14 of 14 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/9c/56e80dc51cccb7b02eb1a8513c0a6a9c/56e80d] DET…re_aggregation) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/f3/a317e7d1ba9317a4b379fd0330a873f3/a317e7] DET…ware_inference) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/85/64f40923a23189e339e66c189f345385/64f409] EVA…ic_performance) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/fc/a98d769345c2f64d51821da97b5377fc/a98d76] EVA…or_attribution) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/cf/9b1b213d54e94d409fdb9e6fd8f0e0cf/9b1b21] EVA…_visualisation) | 1 of 1 ✔
+[]8;;file:///home/kizito/projects/PlasmaSentinel-repro-m5z2Ip/work/11/ddde0ed0c528ac5575c6fd51dab48f11/ddde0e] VER…ion_validation) | 1 of 1 ✔
+Completed at: 29-Nov-2026 23:28:33
+Duration    : 2m 50s
+CPU hours   : 0.2
+Succeeded   : 39
+
+
+	Command being timed: "nextflow run main.nf -profile docker"
+	User time (seconds): 31.40
+	System time (seconds): 9.39
+	Percent of CPU this job got: 23%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:54.59
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 516916
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1168
+	Minor (reclaiming a frame) page faults: 809783
+	Voluntary context switches: 117103
+	Involuntary context switches: 721
+	Swaps: 0
+	File system inputs: 172296
+	File system outputs: 1615960
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

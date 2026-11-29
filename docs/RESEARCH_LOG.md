@@ -1606,3 +1606,50 @@ realisation of the same simulator. It does not establish
 external clinical generalisation or an empirical limit of
 detection.
 
+
+## Phase 100 — Final computational reproducibility
+
+Date: 2026-11-29
+
+Primary benchmark:
+- Simulation seed: 308859
+- Fresh-clone Nextflow tasks: 39/39
+- Nextflow runtime: 2m 50s
+- External wall-clock runtime: 2m 54.59s
+- Scientific checksum verification: 10/10 PASS
+- Simulation checksum manifest: 15/15 matching entries
+
+Independent validation:
+- Simulation seed: 308860
+- Initial Nextflow execution: exit status 1
+- Initial wall-clock runtime: 2m 39.32s
+- Failure: canonical verification incorrectly enabled
+  when the command-line parameter was supplied as false.
+- Correction: explicit Boolean conversion in main.nf.
+- Corrected execution: 38/38 successful tasks
+- Cached tasks: 37
+- Newly executed tasks: 1
+- Resumed wall-clock runtime: 11.61s
+- Final exit status: 0
+
+Published Docker image:
+kizitodevbio/plasmasentinel:1.0.1
+
+Registry digest:
+sha256:684c09117cf48856a89e2f459e4a0441683973bc57120b7dfd64a211a96d1fde
+
+Independent performance metrics, diagnostic predictions
+and simulation checksum manifests matched the previously
+generated independent validation outputs exactly.
+
+All five frozen detector checksums and all ten original
+scientific checksums remained unchanged.
+
+No scientific thresholds, algorithms or simulation seeds
+were modified during the workflow correction.
+
+The fresh-clone test was performed on the development
+computer. The independent validation uses the same
+simulation model with a separate stochastic seed.
+Neither experiment constitutes external clinical validation.
+

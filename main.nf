@@ -58,7 +58,7 @@ workflow {
         scripts
     )
 
-    if (params.verify) {
+    if (params.verify.toString().toBoolean()) {
 
         VERIFY_OUTPUTS(
             SIMULATION.out.simulation_reference,

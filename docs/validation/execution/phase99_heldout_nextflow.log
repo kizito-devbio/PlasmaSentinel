@@ -1,0 +1,1162 @@
+[33mNextflow 26.10.7 is available - Please consider updating your version to it(B[m
+
+ N E X T F L O W   ~  version 26.04.3
+
+Launching `main.nf` [infallible_mahavira] revision: 4028204baa
+
+[-        ] SIM…UIRE_REFERENCES -
+[-        ] SIM…PARE_REFERENCES -
+[-        ] SIM…TE_GROUND_TRUTH -
+[-        ] SIM…:SIMULATE_READS -
+[-        ] DET…ION:BUILD_INDEX -
+
+[-        ] SIM…UIRE_REFERENCES -
+[-        ] SIM…PARE_REFERENCES -
+[-        ] SIM…TE_GROUND_TRUTH -
+[-        ] SIM…:SIMULATE_READS -
+[-        ] DET…ION:BUILD_INDEX -
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+[-        ] SIM…UIRE_REFERENCES | 0 of 1
+[-        ] SIM…PARE_REFERENCES -
+[-        ] SIM…TE_GROUND_TRUTH -
+[-        ] SIM…:SIMULATE_READS -
+[-        ] DET…ION:BUILD_INDEX -
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (1)
+[a9/70ebfc] SIM…efseq_download) | 0 of 1
+[-        ] SIM…PARE_REFERENCES -
+[-        ] SIM…TE_GROUND_TRUTH -
+[-        ] SIM…:SIMULATE_READS -
+[-        ] DET…ION:BUILD_INDEX -
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (3)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 0 of 1
+[a4/4be111] SIM…ulation_design) | 0 of 1
+[-        ] SIM…:SIMULATE_READS -
+[-        ] DET…ION:BUILD_INDEX -
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (3)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 0 of 1
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[-        ] SIM…:SIMULATE_READS -
+[-        ] DET…ION:BUILD_INDEX -
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (3)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[-        ] SIM…:SIMULATE_READS -
+[-        ] DET…ION:BUILD_INDEX | 0 of 1
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (5)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 0 of 1
+[83/709188] DET…eference_index) | 0 of 1
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (5)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 0 of 1
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (5)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[-        ] DET…ION:ALIGN_READS -
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (7)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[35/3ccbdd] DET…(benchmark:N03) | 0 of 14
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (7)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[35/3ccbdd] DET…(benchmark:N03) | 0 of 14
+[-        ] DET…XTRACT_FEATURES -
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (8)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[35/3ccbdd] DET…(benchmark:N03) | 1 of 14
+[-        ] DET…XTRACT_FEATURES | 0 of 1
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (10)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[63/277811] DET…terfactual:B01) | 2 of 14
+[77/517b14] DET…(benchmark:N03) | 0 of 2
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (11)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[63/277811] DET…terfactual:B01) | 2 of 14
+[2a/5dd663] DET…terfactual:P02) | 0 of 2
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (11)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[63/277811] DET…terfactual:B01) | 2 of 14
+[77/517b14] DET…(benchmark:N03) | 1 of 2
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (12)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[d4/e6a941] DET…terfactual:N01) | 3 of 14
+[77/517b14] DET…(benchmark:N03) | 1 of 3
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (12)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[d4/e6a941] DET…terfactual:N01) | 3 of 14
+[77/517b14] DET…(benchmark:N03) | 1 of 3
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (13)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[d4/e6a941] DET…terfactual:N01) | 3 of 14
+[73/1c749e] DET…terfactual:B01) | 2 of 3
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (13)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[d4/e6a941] DET…terfactual:N01) | 3 of 14
+[73/1c749e] DET…terfactual:B01) | 3 of 3
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (14)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[15/221aab] DET…(benchmark:B01) | 4 of 14
+[73/1c749e] DET…terfactual:B01) | 3 of 4
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (15)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[15/221aab] DET…(benchmark:B01) | 4 of 14
+[c5/833383] DET…(benchmark:N01) | 3 of 4
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (16)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[7a/ba6dfd] DET…terfactual:P03) | 5 of 14
+[c5/833383] DET…(benchmark:N01) | 3 of 5
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (16)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[7a/ba6dfd] DET…terfactual:P03) | 5 of 14
+[c5/833383] DET…(benchmark:N01) | 3 of 5
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (17)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[7a/ba6dfd] DET…terfactual:P03) | 5 of 14
+[f6/d61a52] DET…(benchmark:B01) | 4 of 5
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (17)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[7a/ba6dfd] DET…terfactual:P03) | 5 of 14
+[f6/d61a52] DET…(benchmark:B01) | 4 of 5
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (17)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[7a/ba6dfd] DET…terfactual:P03) | 5 of 14
+[f6/d61a52] DET…(benchmark:B01) | 5 of 5
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (18)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[2a/aab672] DET…(benchmark:P03) | 6 of 14
+[f6/d61a52] DET…(benchmark:B01) | 5 of 6
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (18)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[2a/aab672] DET…(benchmark:P03) | 6 of 14
+[f6/d61a52] DET…(benchmark:B01) | 5 of 6
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (19)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[2a/aab672] DET…(benchmark:P03) | 6 of 14
+[cf/09f6bb] DET…terfactual:N01) | 5 of 6
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (19)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[2a/aab672] DET…(benchmark:P03) | 6 of 14
+[cf/09f6bb] DET…terfactual:N01) | 5 of 6
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (19)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[2a/aab672] DET…(benchmark:P03) | 6 of 14
+[cf/09f6bb] DET…terfactual:N01) | 6 of 6
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (20)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[eb/3b110a] DET…(benchmark:P02) | 7 of 14
+[cf/09f6bb] DET…terfactual:N01) | 6 of 6
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (20)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[eb/3b110a] DET…(benchmark:P02) | 7 of 14
+[cf/09f6bb] DET…terfactual:N01) | 6 of 7
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (21)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[eb/3b110a] DET…(benchmark:P02) | 7 of 14
+[40/01d2ad] DET…terfactual:P03) | 6 of 7
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (21)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[eb/3b110a] DET…(benchmark:P02) | 7 of 14
+[40/01d2ad] DET…terfactual:P03) | 6 of 7
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (22)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[6c/7c8291] DET…(benchmark:P01) | 8 of 14
+[40/01d2ad] DET…terfactual:P03) | 6 of 8
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (22)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[6c/7c8291] DET…(benchmark:P01) | 8 of 14
+[40/01d2ad] DET…terfactual:P03) | 6 of 8
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (23)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[6c/7c8291] DET…(benchmark:P01) | 8 of 14
+[89/6cb4d7] DET…(benchmark:P03) | 6 of 8
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (23)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[6c/7c8291] DET…(benchmark:P01) | 8 of 14
+[89/6cb4d7] DET…(benchmark:P03) | 6 of 8
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (23)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[6c/7c8291] DET…(benchmark:P01) | 8 of 14
+[40/01d2ad] DET…terfactual:P03) | 7 of 8
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (23)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[6c/7c8291] DET…(benchmark:P01) | 8 of 14
+[89/6cb4d7] DET…(benchmark:P03) | 8 of 8
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (24)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[77/88e9ca] DET…(benchmark:N02) | 9 of 14
+[89/6cb4d7] DET…(benchmark:P03) | 8 of 9
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (26)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[ce/211092] DET…terfactual:P01) | 10 of 14
+[df/ca2abf] DET…(benchmark:P02) | 8 of 10
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (26)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[ce/211092] DET…terfactual:P01) | 10 of 14
+[df/ca2abf] DET…(benchmark:P02) | 8 of 10
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (27)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[ce/211092] DET…terfactual:P01) | 10 of 14
+[b9/6e08b8] DET…(benchmark:P01) | 8 of 10
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (27)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[ce/211092] DET…terfactual:P01) | 10 of 14
+[b9/6e08b8] DET…(benchmark:P01) | 8 of 10
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (27)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[ce/211092] DET…terfactual:P01) | 10 of 14
+[df/ca2abf] DET…(benchmark:P02) | 9 of 10
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (27)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[ce/211092] DET…terfactual:P01) | 10 of 14
+[b9/6e08b8] DET…(benchmark:P01) | 10 of 10
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (28)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[65/8e289b] DET…terfactual:N02) | 11 of 14
+[b9/6e08b8] DET…(benchmark:P01) | 10 of 11
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (31)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[01/d43d7f] DET…terfactual:N03) | 12 of 14
+[6f/0a0d28] DET…(benchmark:N02) | 10 of 12
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (31)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[01/d43d7f] DET…terfactual:N03) | 12 of 14
+[1f/b6a589] DET…terfactual:P01) | 11 of 12
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (31)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[01/d43d7f] DET…terfactual:N03) | 12 of 14
+[6f/0a0d28] DET…(benchmark:N02) | 12 of 12
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (32)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[01/d43d7f] DET…terfactual:N03) | 13 of 14
+[97/b09c4e] DET…terfactual:N03) | 12 of 13
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (32)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[01/d43d7f] DET…terfactual:N03) | 13 of 14
+[97/b09c4e] DET…terfactual:N03) | 12 of 13
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (32)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[65/8e289b] DET…terfactual:N02) | 14 of 14 ✔
+[97/b09c4e] DET…terfactual:N03) | 12 of 13
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (33)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[65/8e289b] DET…terfactual:N02) | 14 of 14 ✔
+[97/b09c4e] DET…terfactual:N03) | 13 of 14
+[-        ] DET…:MERGE_FEATURES -
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (34)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[65/8e289b] DET…terfactual:N02) | 14 of 14 ✔
+[1f/f38390] DET…terfactual:N02) | 14 of 14 ✔
+[f6/84ee4b] DET…re_aggregation) | 0 of 1
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (34)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[65/8e289b] DET…terfactual:N02) | 14 of 14 ✔
+[1f/f38390] DET…terfactual:N02) | 14 of 14 ✔
+[f6/84ee4b] DET…re_aggregation) | 0 of 1
+[-        ] DET…:CALL_PATHOGENS -
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (35)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[65/8e289b] DET…terfactual:N02) | 14 of 14 ✔
+[1f/f38390] DET…terfactual:N02) | 14 of 14 ✔
+[f6/84ee4b] DET…re_aggregation) | 1 of 1 ✔
+[40/a0fe83] DET…ware_inference) | 0 of 1
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (35)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[65/8e289b] DET…terfactual:N02) | 14 of 14 ✔
+[1f/f38390] DET…terfactual:N02) | 14 of 14 ✔
+[f6/84ee4b] DET…re_aggregation) | 1 of 1 ✔
+[40/a0fe83] DET…ware_inference) | 0 of 1
+[-        ] EVA…ALUATE_DETECTOR -
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (36)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[65/8e289b] DET…terfactual:N02) | 14 of 14 ✔
+[1f/f38390] DET…terfactual:N02) | 14 of 14 ✔
+[f6/84ee4b] DET…re_aggregation) | 1 of 1 ✔
+[40/a0fe83] DET…ware_inference) | 1 of 1 ✔
+[77/f8451d] EVA…ic_performance) | 0 of 1
+[-        ] EVA…:ANALYSE_ERRORS -
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (37)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[65/8e289b] DET…terfactual:N02) | 14 of 14 ✔
+[1f/f38390] DET…terfactual:N02) | 14 of 14 ✔
+[f6/84ee4b] DET…re_aggregation) | 1 of 1 ✔
+[40/a0fe83] DET…ware_inference) | 1 of 1 ✔
+[77/f8451d] EVA…ic_performance) | 1 of 1 ✔
+[d3/4b38d7] EVA…or_attribution) | 0 of 1
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (37)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[65/8e289b] DET…terfactual:N02) | 14 of 14 ✔
+[1f/f38390] DET…terfactual:N02) | 14 of 14 ✔
+[f6/84ee4b] DET…re_aggregation) | 1 of 1 ✔
+[40/a0fe83] DET…ware_inference) | 1 of 1 ✔
+[77/f8451d] EVA…ic_performance) | 1 of 1 ✔
+[d3/4b38d7] EVA…or_attribution) | 0 of 1
+[-        ] EVA…GENERATE_FIGURE -
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (38)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[65/8e289b] DET…terfactual:N02) | 14 of 14 ✔
+[1f/f38390] DET…terfactual:N02) | 14 of 14 ✔
+[f6/84ee4b] DET…re_aggregation) | 1 of 1 ✔
+[40/a0fe83] DET…ware_inference) | 1 of 1 ✔
+[77/f8451d] EVA…ic_performance) | 1 of 1 ✔
+[d3/4b38d7] EVA…or_attribution) | 1 of 1 ✔
+[c9/f632e3] EVA…_visualisation) | 0 of 1
+[-        ] VERIFY_OUTPUTS      -
+
+executor >  local (39)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[65/8e289b] DET…terfactual:N02) | 14 of 14 ✔
+[1f/f38390] DET…terfactual:N02) | 14 of 14 ✔
+[f6/84ee4b] DET…re_aggregation) | 1 of 1 ✔
+[40/a0fe83] DET…ware_inference) | 1 of 1 ✔
+[77/f8451d] EVA…ic_performance) | 1 of 1 ✔
+[d3/4b38d7] EVA…or_attribution) | 1 of 1 ✔
+[c9/f632e3] EVA…_visualisation) | 0 of 1
+[59/797a18] VER…ion_validation) | 0 of 1
+
+executor >  local (39)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[65/8e289b] DET…terfactual:N02) | 14 of 14 ✔
+[1f/f38390] DET…terfactual:N02) | 14 of 14 ✔
+[f6/84ee4b] DET…re_aggregation) | 1 of 1 ✔
+[40/a0fe83] DET…ware_inference) | 1 of 1 ✔
+[77/f8451d] EVA…ic_performance) | 1 of 1 ✔
+[d3/4b38d7] EVA…or_attribution) | 1 of 1 ✔
+[c9/f632e3] EVA…_visualisation) | 0 of 1
+[59/797a18] VER…ion_validation) | 0 of 1
+ERROR ~ Error executing process > 'VERIFY_OUTPUTS (benchmark_regression_validation)'
+
+Caused by:
+  Process `VERIFY_OUTPUTS (benchmark_regression_validation)` terminated with an error exit status (1)
+
+
+Command executed:
+
+  mkdir -p         references/processed         assets         results/features         results/detection         results/evaluation         results/error_analysis
+  
+  cp -L "simulation.fasta" references/processed/
+  cp -L "detection.fasta" references/processed/
+  cp -L "sequence_manifest.tsv" references/processed/
+  cp -L "ground_truth.tsv" assets/
+  cp -L "all_features.tsv" results/features/
+  cp -L "diagnostic_calls.tsv" results/detection/
+  cp -L "performance_metrics.tsv" results/evaluation/
+  cp -L "error_analysis/"* results/error_analysis/
+  
+  python3 "verify_outputs.py"         --checksums "canonical_results.sha256"         --root .         --output reproducibility_verification.tsv
+
+Command exit status:
+  1
+
+Command output:
+  PASS: references/processed/simulation.fasta
+  PASS: references/processed/detection.fasta
+  PASS: references/processed/sequence_manifest.tsv
+  PASS: assets/ground_truth.tsv
+  FAIL: results/features/all_features.tsv
+  FAIL: results/detection/diagnostic_calls.tsv
+  FAIL: results/evaluation/performance_metrics.tsv
+  FAIL: results/error_analysis/infection_failure_analysis.tsv
+  FAIL: results/error_analysis/paired_transition_summary.tsv
+  FAIL: results/error_analysis/evidence_origin_summary.tsv
+  Verified files: 10
+  Failures: 6
+
+Command error:
+  PASS: references/processed/simulation.fasta
+  PASS: references/processed/detection.fasta
+  PASS: references/processed/sequence_manifest.tsv
+  PASS: assets/ground_truth.tsv
+  FAIL: results/features/all_features.tsv
+  FAIL: results/detection/diagnostic_calls.tsv
+  FAIL: results/evaluation/performance_metrics.tsv
+  FAIL: results/error_analysis/infection_failure_analysis.tsv
+  FAIL: results/error_analysis/paired_transition_summary.tsv
+  FAIL: results/error_analysis/evidence_origin_summary.tsv
+  Verified files: 10
+  Failures: 6
+
+Work dir:
+  /home/kizito/projects/PlasmaSentinel/work/59/797a18ce479baf5aa3f1f33c0bc7b4
+
+Container:
+  kizitodevbio/plasmasentinel@sha256:684c09117cf48856a89e2f459e4a0441683973bc57120b7dfd64a211a96d1fde
+
+Tip: view the complete command output by changing to the process work dir and entering the command `cat .command.out`
+
+ -- Check '.nextflow.log' file for details
+
+executor >  local (39)
+[a9/70ebfc] SIM…efseq_download) | 1 of 1 ✔
+[eb/ba3967] SIM…ence_databases) | 1 of 1 ✔
+[a4/4be111] SIM…ulation_design) | 1 of 1 ✔
+[d3/85372e] SIM…read_benchmark) | 1 of 1 ✔
+[83/709188] DET…eference_index) | 1 of 1 ✔
+[65/8e289b] DET…terfactual:N02) | 14 of 14 ✔
+[1f/f38390] DET…terfactual:N02) | 14 of 14 ✔
+[f6/84ee4b] DET…re_aggregation) | 1 of 1 ✔
+[40/a0fe83] DET…ware_inference) | 1 of 1 ✔
+[77/f8451d] EVA…ic_performance) | 1 of 1 ✔
+[d3/4b38d7] EVA…or_attribution) | 1 of 1 ✔
+[c9/f632e3] EVA…_visualisation) | 0 of 1
+[59/797a18] VER…ion_validation) | 0 of 1 ✘
+WARN: Killing running tasks (1)
+ERROR ~ Error executing process > 'VERIFY_OUTPUTS (benchmark_regression_validation)'
+
+Caused by:
+  Process `VERIFY_OUTPUTS (benchmark_regression_validation)` terminated with an error exit status (1)
+
+
+Command executed:
+
+  mkdir -p         references/processed         assets         results/features         results/detection         results/evaluation         results/error_analysis
+  
+  cp -L "simulation.fasta" references/processed/
+  cp -L "detection.fasta" references/processed/
+  cp -L "sequence_manifest.tsv" references/processed/
+  cp -L "ground_truth.tsv" assets/
+  cp -L "all_features.tsv" results/features/
+  cp -L "diagnostic_calls.tsv" results/detection/
+  cp -L "performance_metrics.tsv" results/evaluation/
+  cp -L "error_analysis/"* results/error_analysis/
+  
+  python3 "verify_outputs.py"         --checksums "canonical_results.sha256"         --root .         --output reproducibility_verification.tsv
+
+Command exit status:
+  1
+
+Command output:
+  PASS: references/processed/simulation.fasta
+  PASS: references/processed/detection.fasta
+  PASS: references/processed/sequence_manifest.tsv
+  PASS: assets/ground_truth.tsv
+  FAIL: results/features/all_features.tsv
+  FAIL: results/detection/diagnostic_calls.tsv
+  FAIL: results/evaluation/performance_metrics.tsv
+  FAIL: results/error_analysis/infection_failure_analysis.tsv
+  FAIL: results/error_analysis/paired_transition_summary.tsv
+  FAIL: results/error_analysis/evidence_origin_summary.tsv
+  Verified files: 10
+  Failures: 6
+
+Command error:
+  PASS: references/processed/simulation.fasta
+  PASS: references/processed/detection.fasta
+  PASS: references/processed/sequence_manifest.tsv
+  PASS: assets/ground_truth.tsv
+  FAIL: results/features/all_features.tsv
+  FAIL: results/detection/diagnostic_calls.tsv
+  FAIL: results/evaluation/performance_metrics.tsv
+  FAIL: results/error_analysis/infection_failure_analysis.tsv
+  FAIL: results/error_analysis/paired_transition_summary.tsv
+  FAIL: results/error_analysis/evidence_origin_summary.tsv
+  Verified files: 10
+  Failures: 6
+
+Work dir:
+  /home/kizito/projects/PlasmaSentinel/work/59/797a18ce479baf5aa3f1f33c0bc7b4
+
+Container:
+  kizitodevbio/plasmasentinel@sha256:684c09117cf48856a89e2f459e4a0441683973bc57120b7dfd64a211a96d1fde
+
+Tip: view the complete command output by changing to the process work dir and entering the command `cat .command.out`
+
+ -- Check '.nextflow.log' file for details
+
+Command exited with non-zero status 1
+	Command being timed: "nextflow run main.nf -profile docker --simulation_config /home/kizito/projects/PlasmaSentinel/docs/validation/simulation_parameters.json --detector_config /home/kizito/projects/PlasmaSentinel/conf/detector_parameters.json --outdir /home/kizito/projects/PlasmaSentinel/results_nextflow/heldout_validation --container kizitodevbio/plasmasentinel@sha256:684c09117cf48856a89e2f459e4a0441683973bc57120b7dfd64a211a96d1fde --verify false"
+	User time (seconds): 35.90
+	System time (seconds): 8.10
+	Percent of CPU this job got: 27%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:39.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 549024
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 601
+	Minor (reclaiming a frame) page faults: 803515
+	Voluntary context switches: 116882
+	Involuntary context switches: 894
+	Swaps: 0
+	File system inputs: 944
+	File system outputs: 1625224
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
