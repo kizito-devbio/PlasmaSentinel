@@ -1483,3 +1483,34 @@ or performance metrics were modified.
 The figure was visually inspected and accepted for inclusion
 in the recruitment assignment.
 
+
+## Phase 97: Repository and container publication
+
+Date: 29 November 2026
+
+GitHub repository:
+https://github.com/kizito-devbio/PlasmaSentinel
+
+Initial Git commit:
+87e63ecfd434b5d62d644271490d7ab5a5867aa7
+
+Initial repository contents:
+- 67 files
+- 8001 insertions
+- Main branch synchronised with origin/main
+
+Docker image:
+kizitodevbio/plasmasentinel:1.0.1
+
+Remote manifest digest:
+sha256:684c09117cf48856a89e2f459e4a0441683973bc57120b7dfd64a211a96d1fde
+
+Docker push duration: 19 minutes 39.33 seconds.
+Docker push exit status: 0.
+Remote image manifest verification: PASS.
+
+Repository and container publication completed successfully.
+Unauthenticated public accessibility has not been verified.
+
+No scientific parameters or results were modified.
+
