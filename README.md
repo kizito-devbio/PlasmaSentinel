@@ -1,180 +1,153 @@
 # PlasmaSentinel
 
-**A reproducible benchmark for contamination-aware pathogen detection
-in simulated long-read plasma metagenomic sequencing data.**
+A Nextflow DSL2 workflow for simulation, contamination-aware
+pathogen detection and evaluation of long-read plasma
+metagenomic sequencing data.
 
-Developed by Kizito Ibeojo Sylvester-Ali
+PlasmaSentinel generates synthetic sequencing datasets from
+public reference genomes, performs competitive genomic alignment,
+extracts species-specific evidence and evaluates pathogen detection
+under variable microbial abundance, host background, reagent
+contamination and ONT-like sequencing errors.
 
-## Background
+The workflow uses rule-based detection and a Gamma-Poisson
+contamination model rather than supervised classifier training.
 
-Detecting pathogens from plasma cell-free DNA (cfDNA) is not simply
-a question of identifying microbial sequences. In low-biomass samples,
-the distinction between infection, background microbial DNA and reagent
-contamination can be difficult to establish. Sequencing errors and
-incomplete reference databases introduce further uncertainty.
+## Requirements
 
-I developed PlasmaSentinel to investigate these challenges within a
-controlled computational experiment. The central question is whether
-a pathogen detection method can distinguish genuine infection from
-background signals while remaining sensitive to low pathogen loads
-under simulated Oxford Nanopore-like sequencing conditions.
+- Nextflow
+- Docker
+- Java compatible with the installed Nextflow version
+- Linux/amd64-compatible execution environment
+- Internet access for reference genome acquisition
 
-The project combines stochastic biological simulation, competitive
-genomic alignment, feature-based classification and Bayesian
-contamination modelling in a reproducible Nextflow DSL2 workflow.
+The workflow was tested using Nextflow 26.04.3 and Docker 29.1.3.
 
-Rather than training a supervised machine learning classifier on a
-very small dataset, I use interpretable diagnostic rules and an explicit
-statistical model of background contamination.
+## Installation and usage
+
+Clone the repository:
+
+```bash
+git clone https://github.com/kizito-devbio/PlasmaSentinel.git
+cd PlasmaSentinel
+```
+
+Run the complete workflow:
+
+```bash
+nextflow run main.nf -profile docker
+```
+
+The default container is:
+
+```text
+kizitodevbio/plasmasentinel:1.0.1
+```
+
+The container is available through
+[Docker Hub](https://hub.docker.com/r/kizitodevbio/plasmasentinel).
+
+For execution with the exact validated container image:
+
+```bash
+nextflow run main.nf \
+    -profile docker \
+    --container kizitodevbio/plasmasentinel@sha256:684c09117cf48856a89e2f459e4a0441683973bc57120b7dfd64a211a96d1fde
+```
+
+To resume an interrupted execution:
+
+```bash
+nextflow run main.nf -profile docker -resume
+```
+
+Results are written to `results_nextflow/` by default.
 
 ## Workflow
 
-PlasmaSentinel consists of three scientific subworkflows and a final
+The workflow comprises three subworkflows and a final
 reproducibility verification process.
 
 ```mermaid
 flowchart TD
+    A[Reference genomes] --> B[Reference preparation]
+    C[Benchmark design] --> D[Ground truth generation]
+    A --> D
+    B --> E[Read simulation]
+    C --> E
 
-    INPUT["Public NCBI RefSeq genomes"]
-    DESIGN["Benchmark design and simulation parameters"]
-    CONFIG["Detector configuration"]
+    E --> F[ONT-like reads]
+    E --> G[Matched error-free reads]
+    E --> H[Read provenance]
 
-    subgraph SIM["1. Simulation"]
-        direction TB
-        ACQ["ACQUIRE_REFERENCES"]
-        PREP["PREPARE_REFERENCES"]
-        TRUTH["GENERATE_GROUND_TRUTH"]
-        SIMREAD["SIMULATE_READS"]
+    B --> I[Reference indexing]
+    I --> J[Competitive alignment]
+    F --> J
+    G --> J
 
-        ACQ --> PREP
-        ACQ --> TRUTH
-        PREP --> SIMREAD
-    end
+    J --> K[Feature extraction]
+    K --> L[Feature aggregation]
+    L --> M[Pathogen detection]
 
-    INPUT --> ACQ
-    DESIGN --> TRUTH
-    DESIGN --> SIMREAD
+    M --> N[Performance evaluation]
+    D --> N
 
-    SIMREAD --> NOISY["7 ONT-like FASTQ files"]
-    SIMREAD --> CLEAN["7 matched error-free FASTQ files"]
-    SIMREAD --> PROV["Simulation provenance"]
-    TRUTH --> GT["ground_truth.tsv"]
+    H --> O[Error analysis]
+    K --> O
+    L --> O
 
-    subgraph DET["2. Pathogen detection"]
-        direction TB
-        INDEX["BUILD_INDEX"]
-        ALIGN["ALIGN_READS"]
-        FEATURES["EXTRACT_FEATURES"]
-        MERGE["MERGE_FEATURES"]
-        CALL["CALL_PATHOGENS"]
+    N --> P[Figure generation]
+    O --> P
 
-        INDEX --> ALIGN
-        ALIGN --> FEATURES
-        FEATURES --> MERGE
-        MERGE --> CALL
-    end
-
-    PREP --> INDEX
-    PREP --> FEATURES
-    NOISY --> ALIGN
-    CLEAN --> ALIGN
-
-    CONFIG --> INDEX
-    CONFIG --> ALIGN
-    CONFIG --> FEATURES
-    CONFIG --> CALL
-
-    CALL --> PRED["M1, M2 and M3 diagnostic calls"]
-
-    subgraph EVAL["3. Evaluation and error analysis"]
-        direction TB
-        EVALUATE["EVALUATE_DETECTOR"]
-        ERRORS["ANALYSE_ERRORS"]
-        FIGURE["GENERATE_FIGURE"]
-
-        EVALUATE --> ERRORS
-        EVALUATE --> FIGURE
-        ERRORS --> FIGURE
-    end
-
-    GT --> EVALUATE
-    PRED --> EVALUATE
-    PROV --> ERRORS
-    DESIGN --> ERRORS
-    CONFIG --> ERRORS
-    FEATURES --> ERRORS
-    MERGE --> ERRORS
-
-    EVALUATE --> METRICS["Diagnostic performance"]
-    ERRORS --> ATTRIB["Mechanistic failure attribution"]
-    FIGURE --> PLOT["Benchmark figure"]
-
-    PREP --> VERIFY["VERIFY_OUTPUTS"]
-    GT --> VERIFY
-    MERGE --> VERIFY
-    PRED --> VERIFY
-    METRICS --> VERIFY
-    ATTRIB --> VERIFY
-
-    VERIFY --> REPORT["Reproducibility verification"]
-
-    classDef input fill:#E8EEF5,stroke:#52769A,color:#20364D
-    classDef simulation fill:#E3F2ED,stroke:#398675,color:#194B40
-    classDef detection fill:#E4EDF7,stroke:#356FA3,color:#20364D
-    classDef evaluation fill:#FFF1DC,stroke:#C68A32,color:#694715
-    classDef output fill:#F1F3F5,stroke:#89939E,color:#303B45
-
-    class INPUT,DESIGN,CONFIG input
-    class ACQ,PREP,TRUTH,SIMREAD simulation
-    class INDEX,ALIGN,FEATURES,MERGE,CALL detection
-    class EVALUATE,ERRORS,FIGURE evaluation
-    class NOISY,CLEAN,PROV,GT,PRED,METRICS,ATTRIB,PLOT,VERIFY,REPORT output
+    B --> Q[Reproducibility verification]
+    D --> Q
+    L --> Q
+    M --> Q
+    N --> Q
+    O --> Q
 ```
 
-Ground truth and simulation provenance are kept outside the diagnostic
-inference stage. Ground truth is used to evaluate predictions, while
-read provenance supports retrospective investigation of diagnostic
-failures.
+Ground truth is used for evaluation only. Simulation provenance
+is used for retrospective error analysis. Neither is supplied
+to the pathogen detection stage.
 
 ## Benchmark design
 
-The benchmark represents six patient samples and one extraction blank.
+The default benchmark contains seven simulated samples:
+three infection-positive samples, three healthy donor samples
+and one extraction blank.
 
-| Sample | Category | Infection target | Load (copies/mL) |
+| Sample | Category | Infection target | Copies/mL |
 |---|---|---|---:|
-| P01 | Confirmed infection | *Staphylococcus aureus* | 10,000 |
-| P02 | Confirmed infection | *Klebsiella pneumoniae* | 1,000 |
-| P03 | Confirmed infection | *Pseudomonas aeruginosa* | 10 |
-| N01 | Healthy donor | None | 0 |
-| N02 | Healthy donor | None | 0 |
-| N03 | Healthy donor | None | 0 |
+| P01 | Positive | *Staphylococcus aureus* | 10,000 |
+| P02 | Positive | *Klebsiella pneumoniae* | 1,000 |
+| P03 | Positive | *Pseudomonas aeruginosa* | 10 |
+| N01 | Negative | None | 0 |
+| N02 | Negative | None | 0 |
+| N03 | Negative | None | 0 |
 | B01 | Extraction blank | None | 0 |
 
-The three positive samples span three orders of magnitude in pathogen
-concentration. The lowest concentration was deliberately selected to
-investigate detection under limited molecular recovery.
+Each sample is generated under two matched conditions:
 
-Each sample is generated under two matched sequencing conditions:
+- ONT-like sequencing errors.
+- Error-free sequencing.
 
-- ONT-like sequencing errors, forming the primary benchmark.
-- Error-free sequencing, used to isolate the contribution of
-  sequencing errors to diagnostic failure.
+Both conditions originate from the same sampled DNA fragments.
+The resulting fourteen FASTQ files represent seven simulated
+samples rather than fourteen independent biological samples.
 
-Both conditions contain the same underlying sampled DNA fragments.
-The fourteen FASTQ files therefore represent seven independent
-simulated samples, not fourteen independent biological samples.
+The sample design is defined in
+[`assets/benchmark_design.tsv`](assets/benchmark_design.tsv).
 
 ## Reference genomes
 
-The simulation uses real genomic sequences obtained from public
-NCBI RefSeq records rather than randomly generated nucleotide
-sequences.
+Reference sequences are obtained from public NCBI RefSeq records.
 
-For the three diagnostic pathogens, different assemblies are used
-for simulation and detection. This avoids evaluating the detector
-against the exact pathogen genomes from which the reads originated.
+Separate assemblies are used for simulation and detection of
+the three diagnostic pathogens. Background organisms and the
+human reference are shared between the two databases.
 
-| Organism | RefSeq assembly | Usage |
+| Organism | RefSeq accession | Usage |
 |---|---|---|
 | *S. aureus* | GCF_057127025.1 | Simulation |
 | *S. aureus* | GCF_057077345.1 | Detection |
@@ -186,366 +159,305 @@ against the exact pathogen genomes from which the reads originated.
 | *S. argenteus* | GCF_000236925.1 | Both |
 | *K. variicola* | GCF_988244305.1 | Both |
 | *R. pickettii* | GCF_016466415.2 | Both |
+| *Homo sapiens*, chromosome 22 | NC_000022.11 | Both |
 
-Human chromosome 22 (NC_000022.11, GRCh38.p14) is used as a
-computationally manageable representation of human genomic background.
+Human chromosome 22 is obtained from GRCh38.p14 and serves as
+a reduced representation of human genomic background.
 
-Reference selection, accession versions, download provenance and
-integrity information are available in:
+Reference acquisition includes accession, sequence integrity
+and checksum validation.
+
+Reference metadata:
 
 - [Reference selection](assets/reference_selection.tsv)
 - [Bacterial reference manifest](assets/reference_manifest.tsv)
 - [Human reference manifest](assets/host_reference_manifest.tsv)
 
-## Simulation
+## Simulation model
 
-### Molecular recovery and pathogen abundance
+### Molecular recovery
 
-A pathogen's concentration in plasma does not directly determine
-the number of sequencing reads recovered from it. DNA can be lost
-during extraction and library preparation, particularly when the
-starting concentration is low.
+Molecular recovery and sequencing fragment generation are
+modelled as successive Poisson processes.
 
-To represent this uncertainty, molecular recovery and subsequent
-fragment generation are modelled as two stochastic processes.
-
-For a pathogen concentration C, plasma volume V and molecular
-recovery efficiency eta:
+For pathogen concentration $C$, plasma volume $V$ and
+recovery efficiency $\eta$:
 
 $$
 M \sim \operatorname{Poisson}(CV\eta)
 $$
 
-The number of infection-derived sequencing fragments is then:
+The number of infection-derived reads is:
 
 $$
 R \mid M \sim \operatorname{Poisson}(M\lambda)
 $$
 
-The simulation assumes a plasma volume of 1 mL, molecular recovery
-efficiency of 20%, and an expected yield of 0.5 sequenced fragments
-per recovered genome equivalent.
+where $\lambda$ represents the expected number of sequenced
+fragments per recovered genome equivalent.
 
-These are experimental modelling assumptions, not empirically
-measured clinical recovery parameters.
+| Parameter | Default |
+|---|---:|
+| Plasma volume | 1 mL |
+| Molecular recovery efficiency | 0.20 |
+| Fragments per recovered genome equivalent | 0.5 |
+| Random seed | 308859 |
 
-The expected infection-derived read counts are consequently
-1,000, 100 and 1 for P01, P02 and P03, respectively.
+The expected infection-derived read counts for the three
+positive samples are 1,000, 100 and 1, respectively.
 
-### Fragment lengths and sequencing errors
+### Read lengths and sequencing errors
 
-Fragments are sampled from real reference genomes using a truncated
-lognormal length distribution between 500 and 10,000 bp, with a
-median distribution parameter of 1,900 bp.
+DNA fragments are sampled from reference genome regions
+containing canonical nucleotides.
 
-Individual read error probabilities are drawn from:
+Fragment lengths follow a truncated lognormal distribution.
+Read-specific error probabilities follow a Beta distribution.
+
+| Parameter | Default |
+|---|---:|
+| Minimum fragment length | 500 bp |
+| Maximum fragment length | 10,000 bp |
+| Lognormal median parameter | 1,900 bp |
+| Lognormal sigma | 0.7 |
+| Mean error probability | 0.08 |
+| Beta concentration | 80 |
+| Substitution fraction | 0.35 |
+| Insertion fraction | 0.25 |
+| Deletion fraction | 0.40 |
+| Minimum homopolymer run | 4 bases |
+| Homopolymer indel weight | 2.0 |
+
+The read-specific error probability is sampled from:
 
 $$
 p_i \sim \operatorname{Beta}(6.4,73.6)
 $$
 
-This gives a nominal mean error probability of 8%, while allowing
-error rates to vary between reads.
+Insertions and deletions account for 65% of modelled error
+events. Indel positions within homopolymer runs receive
+increased sampling weight.
 
-| Error type | Proportion of error events |
-|---|---:|
-| Substitution | 35% |
-| Insertion | 25% |
-| Deletion | 40% |
-
-Insertions and deletions together account for 65% of modelled error
-events. Indel positions within homopolymer runs of at least four
-identical nucleotides receive twice the relative sampling weight.
-
-This is a simplified ONT-like error model. It is not intended to
-reproduce the complete error characteristics of a particular
-Nanopore chemistry or basecalling model.
+Matched error-free and noisy reads retain corresponding read
+identifiers for retrospective comparison.
 
 ### Host background and contamination
 
 Human DNA forms the dominant component of the patient samples.
 
-The benchmark also includes *S. epidermidis*, *S. argenteus* and
-*K. variicola* as background or closely related organisms that
-could complicate species-level identification.
+*Staphylococcus epidermidis*, *Staphylococcus argenteus*
+and *Klebsiella variicola* are included as background or
+closely related organisms.
 
-Reagent contamination is represented using *Ralstonia pickettii*
-and *Staphylococcus aureus*. A shared batch contamination intensity
-is sampled from a Gamma distribution, followed by sample-specific
-Poisson sampling of contaminant reads.
+Reagent contamination is represented by *Ralstonia pickettii*
+and *Staphylococcus aureus*. Batch-level contamination
+intensities are sampled from Gamma distributions, followed
+by sample-specific Poisson sampling.
 
-All seven samples are exposed to the shared contamination process.
-Sample N03 receives threefold contamination exposure to investigate
-the consequences of unequal background contamination.
+All samples are exposed to the shared contamination process.
+N03 receives threefold contamination exposure.
 
 The extraction blank contains no original biological template.
-Any reads recovered from it originate from simulated reagent
-contamination.
 
 ### Ground truth
 
-The [ground truth](assets/ground_truth.tsv) contains 56
-sample-organism records describing the biological design before
-contamination, molecular recovery and sequencing.
+The ground-truth table records the biological sample design
+before molecular recovery, reagent contamination and
+sequencing.
 
-It includes explicit organism absences and distinguishes template
-presence from true infection.
+It contains one row per sample-organism combination,
+including explicit absences and separate indicators for
+template presence and true infection.
 
-The simulation uses a fixed random seed of 308859.
+The default design contains 56 ground-truth records,
+including 21 diagnostic target pairs.
 
-Further details are provided in the
-[simulation model documentation](docs/SIMULATION_MODEL.md)
-and [simulation configuration](assets/simulation_parameters.json).
+See:
+
+- [Ground truth](assets/ground_truth.tsv)
+- [Simulation parameters](assets/simulation_parameters.json)
+- [Simulation model documentation](docs/SIMULATION_MODEL.md)
 
 ## Pathogen detection
 
-Reads are competitively aligned against pathogen, background
-organism and human reference sequences using Minimap2 with the
-`map-ont` preset.
+Reads are aligned competitively against pathogen, background
+organism and human reference sequences using Minimap2 with
+the `map-ont` preset.
 
-Competitive alignment is important here because a read aligning
-to a pathogen does not necessarily provide sufficient evidence
-for species-specific identification.
+Primary and secondary alignments are retained for assessment
+of alignment quality and competing species evidence.
 
-Three diagnostic approaches are compared.
+Three detection methods are evaluated.
 
-### M1: Naive alignment baseline
+### M1: Alignment baseline
 
-A pathogen is called present if at least one primary alignment
-supports that species.
+A pathogen is called present when at least one primary
+alignment supports the target species.
 
-This deliberately permissive baseline illustrates the consequences
-of treating sequence detection as evidence of infection without
-considering the strength or distribution of that evidence.
+### M2: Genomic evidence filtering
 
-### M2: Genomic evidence-filtered detection
+Read-level evidence is filtered using the following
+thresholds:
 
-M2 evaluates alignment reliability and species specificity before
-making a sample-level diagnostic call.
-
-| Read-level feature | Minimum requirement |
+| Feature | Minimum requirement |
 |---|---:|
 | Mapping quality | 20 |
-| Alignment identity | 80% |
-| Query coverage | 70% |
+| Alignment identity | 0.80 |
+| Query coverage | 0.70 |
 | Aligned query bases | 300 |
-| Relative competing-species alignment score margin | 5% |
+| Relative competing-species score margin | 0.05 |
 
-A positive diagnostic call additionally requires at least three
+A positive sample-level call requires at least three
 qualified reads distributed across at least two distinct
 10 kb genomic windows.
 
-The alignment thresholds accommodate simulated long-read errors
-while rejecting weak or ambiguous matches. The sample-level
-requirements reduce dependence on isolated reads and evidence
-restricted to a single genomic region.
+### M3: Contamination-aware detection
 
-These are heuristic diagnostic thresholds, not clinically
-established cut-offs.
+M3 combines the M2 genomic evidence requirements with a
+Gamma-Poisson model of background contamination.
 
-### M3: Contamination-aware statistical detection
-
-M3 extends M2 by evaluating whether the observed qualified read
-count is compatible with the background contamination estimated
-from the extraction blank.
-
-For a target pathogen, the background intensity is assigned a
-Gamma prior:
+For each diagnostic target, the background intensity
+$\theta$ follows a Gamma prior parameterised by shape
+and rate:
 
 $$
 \theta \sim \operatorname{Gamma}(0.5,0.5)
 $$
 
-Given B qualified reads in the blank and blank exposure e_b,
-the posterior distribution is:
+Given $B$ qualified reads in the extraction blank and
+blank exposure $e_b$:
 
 $$
 \theta \mid B \sim
 \operatorname{Gamma}(0.5+B,\;0.5+e_b)
 $$
 
-Integrating over this posterior gives a negative binomial
-posterior predictive distribution for the expected background
-read count in a patient sample.
+For patient exposure $e_s$, the posterior predictive
+background read count follows a negative binomial
+distribution:
 
-M3 requires the M2 genomic evidence criteria to be satisfied
-and the posterior predictive upper-tail probability to be no
-greater than 0.05/3, accounting nominally for the three
-diagnostic targets tested within each sample.
+$$
+R_{\mathrm{bg}} \mid B \sim
+\operatorname{NegBin}
+\left(
+0.5+B,\;
+\frac{0.5+e_b}{0.5+e_b+e_s}
+\right)
+$$
 
-Equal patient and blank exposure is assumed during inference.
-The detector does not receive the hidden sample-specific
-contamination exposure used by the simulator.
+A positive call requires the M2 criteria and a posterior
+predictive upper-tail probability no greater than the
+configured significance threshold.
 
-The complete detector configuration is available in
-[detector_parameters.json](conf/detector_parameters.json).
+The default threshold is $0.05/3$, applying a nominal
+Bonferroni adjustment across the three diagnostic targets
+within each patient sample.
 
-## Results
+Patient and blank exposure are assumed equal during
+inference. The detector does not receive the simulated
+sample-specific contamination exposure.
 
-The primary benchmark contains 89,025 reads, approximately
-98.51% of which originate from the human reference.
+Detector parameters are defined in
+[`conf/detector_parameters.json`](conf/detector_parameters.json).
 
-Evaluation is performed across 18 patient-pathogen pairs,
-comprising three true infection-positive pairs and fifteen
-infection-negative pairs. The extraction blank is assessed
-separately as a laboratory control.
+## Evaluation
 
-Given this class imbalance, sensitivity, specificity, positive
-predictive value and balanced accuracy are more informative
-than accuracy alone.
+Predictions are evaluated against the presimulation
+ground truth.
 
-| Metric | M1 | M2 | M3 |
-|---|---:|---:|---:|
-| True positives | 2 | 2 | 2 |
-| True negatives | 13 | 15 | 15 |
-| False positives | 2 | 0 | 0 |
-| False negatives | 1 | 1 | 1 |
-| Sensitivity | 66.67% | 66.67% | 66.67% |
-| Specificity | 86.67% | 100% | 100% |
-| PPV | 50.00% | 100% | 100% |
-| F1 score | 57.14% | 80.00% | 80.00% |
-| Balanced accuracy | 76.67% | 83.33% | 83.33% |
+The extraction blank is assessed separately from the
+patient samples.
 
-![PlasmaSentinel benchmark performance](docs/benchmark/benchmark_performance.png)
+Evaluation outputs include:
 
-**Figure 1.** Diagnostic performance across the three detection
-methods (A), expected and realised infection-derived read counts
-(B), and qualified infection-derived reads under matched error-free
-and ONT-like sequencing conditions (C). Panels B and C use a
-symmetrical logarithmic scale with a linear region between zero
-and one read. Numerical annotations represent untransformed values.
+- True positives, true negatives, false positives and
+  false negatives.
+- Sensitivity, specificity, PPV and NPV.
+- F1 score, accuracy and balanced accuracy.
+- Matthews correlation coefficient.
+- Exact Clopper-Pearson confidence intervals.
+- Species-level performance and diagnostic errors.
 
-The genomic evidence requirements eliminated both false positives
-observed with the naive baseline without introducing additional
-false negatives.
+Error analysis uses read provenance and matched sequencing
+conditions to distinguish molecular recovery failures,
+fragment-generation failures, contamination-associated
+signals and sequencing-error effects.
 
-M3 produced the same diagnostic classifications as M2.
-Consequently, this benchmark does not establish an independent
-performance benefit from the Bayesian contamination component.
+## Independent validation
 
-Full performance estimates, confidence intervals and diagnostic
-errors are available in [docs/benchmark](docs/benchmark/).
+An independent simulated dataset is generated using
+random seed 308860 while retaining the original sample
+design and detector configuration.
 
-## Understanding the diagnostic failures
+The detector parameters remain unchanged between the
+primary benchmark and independent validation.
 
-### Low-load molecular dropout
+Run the validation dataset using:
 
-The most informative failure occurred in P03, the deliberately
-low-load *P. aeruginosa* infection.
+```bash
+nextflow run main.nf \
+    -profile docker \
+    --simulation_config "$PWD/docs/validation/simulation_parameters.json" \
+    --outdir "$PWD/results_nextflow/heldout_validation" \
+    --verify false
+```
 
-| Pathogen | Expected reads | Realised reads | Qualified error-free | Qualified ONT-like |
-|---|---:|---:|---:|---:|
-| *S. aureus* | 1,000 | 996 | 899 | 903 |
-| *K. pneumoniae* | 100 | 100 | 74 | 74 |
-| *P. aeruginosa* | 1 | 0 | 0 | 0 |
+Canonical checksum verification is disabled for this run
+because the independent seed produces different sequencing
+reads and scientific outputs.
 
-Although the original sample contained a simulated infection
-at 10 copies/mL, no pathogen genome equivalents were recovered
-during stochastic molecular sampling.
+The validation protocol and corresponding results are
+available in:
 
-Under the specified recovery model, the probability of recovering
-zero genome equivalents at this concentration is approximately
-13.53%.
+- [Validation protocol](docs/VALIDATION_PROTOCOL.md)
+- [Primary benchmark metrics](docs/benchmark/performance_metrics.tsv)
+- [Independent validation metrics](docs/validation/performance_metrics.tsv)
+- [Independent validation outputs](docs/validation/)
 
-The probability of generating zero infection-derived reads,
-including both recovery and fragment-generation uncertainty,
-is approximately 45.52%.
+## Configuration
 
-The resulting false negative therefore arose before sequencing.
-Improving alignment or classification alone would not recover
-molecules absent from the sequencing library.
-
-This is a model-dependent observation, not an experimentally
-established clinical limit of detection.
-
-### Contamination-associated false positives
-
-The naive detector produced false-positive *S. aureus* calls
-in healthy samples N01 and N03.
-
-Read-level provenance established that these signals originated
-from genuine reagent-derived *S. aureus* sequences rather than
-incorrect taxonomic assignments.
-
-The genomic evidence-filtered and contamination-aware detectors
-rejected both signals.
-
-The extraction blank contained nine *R. pickettii* reads but
-no realised *S. aureus* reads. This illustrates an important
-limitation of relying on a single extraction blank: absence of
-a contaminant in the control does not guarantee its absence
-from patient samples.
-
-### Sequencing-error effects
-
-Comparing matched error-free and noisy reads allowed sequencing
-errors to be investigated independently of molecular sampling.
-
-Sequencing errors changed the qualification of individual reads,
-but did not change the final diagnostic classifications in this
-benchmark.
-
-The slightly higher qualified read count for noisy *S. aureus*
-reads should not be interpreted as evidence that sequencing
-errors improve diagnostic sensitivity. It reflects alignment
-and filtering differences within this particular simulation.
-
-## Running PlasmaSentinel
-
-### Requirements
-
-- Nextflow
-- Docker
-- Internet access for public reference genome acquisition
-- Linux/amd64-compatible execution environment
-
-The workflow was tested with Nextflow 26.04.3 and Docker 29.1.3.
-
-The container includes the following scientific software:
-
-| Software | Tested version |
+| Parameter | Default or purpose |
 |---|---|
-| Python | 3.11.18 |
-| Minimap2 | 2.28-r1209 |
-| Samtools | 1.20 |
-| NumPy | 1.26.4 |
-| SciPy | 1.13.1 |
-| Pandas | 2.2.2 |
-| Matplotlib | 3.9.2 |
-| Biopython | 1.84 |
-| scikit-learn | 1.5.2 |
-| pytest | 8.3.3 |
+| `--outdir` | `results_nextflow` |
+| `--container` | `kizitodevbio/plasmasentinel:1.0.1` |
+| `--simulation_config` | `assets/simulation_parameters.json` |
+| `--detector_config` | `conf/detector_parameters.json` |
+| `--alignment_cpus` | 4 |
+| `--alignment_forks` | 2 |
+| `--verify` | `true` |
+| `--expected_checksums` | `assets/validation/canonical_results.sha256` |
 
-The configured container image is
-`kizitodevbio/plasmasentinel:1.0.1`.
+Workflow defaults and resource allocations are defined in
+[`nextflow.config`](nextflow.config) and
+[`conf/modules.config`](conf/modules.config).
 
-### Execute the complete benchmark
+## Output files
 
-From the project root:
+Paths are relative to the configured output directory.
 
-```bash
-nextflow run main.nf -profile docker
-```
-
-This command acquires the reference genomes, generates the
-ground truth and sequencing datasets, performs pathogen
-detection, evaluates the predictions, investigates errors,
-generates the figure and verifies the scientific outputs.
-
-If the remote container is unavailable, the image can be
-built locally using the supplied Dockerfile:
-
-```bash
-docker build -t kizitodevbio/plasmasentinel:1.0.1 .
-```
-
-The same Nextflow execution command can then be used.
-
-To resume an interrupted execution:
-
-```bash
-nextflow run main.nf -profile docker -resume
-```
+| Output | Description |
+|---|---|
+| `references/acquisition/` | Reference acquisition metadata |
+| `references/index/` | Minimap2 reference index |
+| `ground_truth/assets/ground_truth.tsv` | Presimulation ground truth |
+| `simulation/simulated/benchmark/` | ONT-like FASTQ files |
+| `simulation/simulated/counterfactual/` | Matched error-free FASTQ files |
+| `simulation/simulated/simulation_audit/` | Simulation summaries, provenance and checksums |
+| `alignments/` | Compressed PAF alignments |
+| `features/all_features.tsv` | Aggregated diagnostic features |
+| `features/features/` | Per-sample features and read-level evidence |
+| `detection/detection/diagnostic_calls.tsv` | Pathogen predictions |
+| `detection/detection/detector_audit.json` | Detector execution metadata |
+| `evaluation/performance_metrics.tsv` | Diagnostic performance |
+| `evaluation/species_metrics.tsv` | Species-level performance |
+| `evaluation/diagnostic_errors.tsv` | Incorrect diagnostic calls |
+| `evaluation/blank_quality_control.tsv` | Extraction blank assessment |
+| `error_analysis/infection_failure_analysis.tsv` | Infection failure attribution |
+| `error_analysis/paired_transition_summary.tsv` | Paired read qualification |
+| `error_analysis/evidence_origin_summary.tsv` | Source attribution of diagnostic evidence |
+| `figures/` | Benchmark visualisation |
+| `validation/reproducibility_verification.tsv` | Canonical checksum verification |
+| `execution/` | Nextflow trace, report, timeline and DAG |
 
 ## Repository structure
 
@@ -561,14 +473,6 @@ PlasmaSentinel/
 │   ├── conda-linux-64.lock
 │   └── validation/
 ├── bin/
-│   ├── create_ground_truth.py
-│   ├── simulate_reads.py
-│   ├── extract_features.py
-│   ├── call_pathogens.py
-│   ├── evaluate_detector.py
-│   ├── analyse_errors.py
-│   ├── generate_figure.py
-│   └── verify_outputs.py
 ├── conf/
 │   ├── detector_parameters.json
 │   └── modules.config
@@ -579,8 +483,10 @@ PlasmaSentinel/
 │   └── evaluation.nf
 ├── docs/
 │   ├── SIMULATION_MODEL.md
+│   ├── VALIDATION_PROTOCOL.md
 │   ├── RESEARCH_LOG.md
-│   └── benchmark/
+│   ├── benchmark/
+│   └── validation/
 ├── tests/
 │   └── test_detector.py
 ├── Dockerfile
@@ -590,136 +496,106 @@ PlasmaSentinel/
 └── README.md
 ```
 
-The tree highlights the principal analysis scripts and configuration
-files. Additional reference acquisition and execution utilities
-are retained in `bin/`.
+The `bin/` directory contains reference acquisition,
+simulation, feature extraction, detection, evaluation
+and verification utilities.
 
-Generated FASTQ files, reference databases, alignment files and
-temporary execution directories are excluded from version control.
+The standalone batch scripts are retained for the original
+benchmark design. Nextflow is the primary execution interface.
 
-## Workflow outputs
+Generated sequencing data, reference databases, alignments
+and temporary execution directories are excluded from
+version control.
 
-Results are written to `results_nextflow/` by default.
+## Software environment
 
-| Relative output path | Description |
+| Software | Tested version |
 |---|---|
-| `ground_truth/assets/ground_truth.tsv` | Presimulation biological truth |
-| `simulation/simulated/benchmark/` | Primary ONT-like FASTQ files |
-| `simulation/simulated/counterfactual/` | Matched error-free FASTQ files |
-| `simulation/simulated/simulation_audit/` | Read provenance and simulation summaries |
-| `alignments/` | Compressed PAF alignments |
-| `features/all_features.tsv` | Combined diagnostic evidence |
-| `detection/detection/diagnostic_calls.tsv` | Pathogen presence/absence predictions |
-| `evaluation/performance_metrics.tsv` | Diagnostic metrics and confidence intervals |
-| `evaluation/diagnostic_errors.tsv` | Incorrect diagnostic calls |
-| `error_analysis/infection_failure_analysis.tsv` | Mechanistic failure attribution |
-| `error_analysis/paired_transition_summary.tsv` | Paired read qualification analysis |
-| `figures/benchmark_performance.pdf` | Vector scientific figure |
-| `validation/reproducibility_verification.tsv` | Scientific checksum verification |
-| `execution/` | Nextflow trace, timeline, report and DAG |
+| Nextflow | 26.04.3 |
+| Python | 3.11.18 |
+| Minimap2 | 2.28-r1209 |
+| Samtools | 1.20 |
+| NumPy | 1.26.4 |
+| SciPy | 1.13.1 |
+| Pandas | 2.2.2 |
+| Matplotlib | 3.9.2 |
+| Biopython | 1.84 |
+| scikit-learn | 1.5.2 |
+| pytest | 8.3.3 |
 
-## Computational reproducibility
+The container environment is defined in the
+[`Dockerfile`](Dockerfile) and
+[`environment.yml`](environment.yml).
 
-The integrated workflow was successfully executed on
-29 November 2026.
+To build the container locally:
 
-| Execution measure | Observed result |
-|---|---|
-| Nextflow processes | 13 |
-| Successful tasks | 39 |
-| Nextflow-reported duration | 2 min 31 s |
-| External wall-clock duration | 2 min 36.14 s |
-| Integrated simulation runtime | 25.287 s |
-| Scientific output checksum checks | 10/10 passed |
-| Simulation checksum manifest comparison | Identical |
-| Exit status | 0 |
+```bash
+docker build -t kizitodevbio/plasmasentinel:1.0.1 .
+```
 
-Repeated simulations within the tested Docker environment
-produced identical checksums for the fourteen FASTQ files
-and read provenance file.
+An explicit Conda package list is also retained in
+[`assets/conda-linux-64.lock`](assets/conda-linux-64.lock).
+Rebuilding directly from this package list has not been
+independently tested.
 
-Small differences were observed between local and containerised
-noisy-read generation. Deterministic reproducibility is therefore
-claimed within the tested container environment rather than
-across arbitrary software versions or platforms.
+## Testing and reproducibility
 
-The Dockerfile, environment specification and explicit Conda
-package list are retained. Rebuilding directly from the explicit
-package list has not been independently tested.
+Run the detector unit tests:
 
-The scientific development history, including implementation
-decisions, execution failures, corrections and validation results,
-is recorded in the [research log](docs/RESEARCH_LOG.md).
+```bash
+docker run --rm \
+    --user "$(id -u):$(id -g)" \
+    -v "$PWD:/workspace" \
+    -w /workspace \
+    kizitodevbio/plasmasentinel:1.0.1 \
+    python -m pytest tests/test_detector.py -v
+```
 
-## Limitations and clinical relevance
+The default workflow verifies selected scientific outputs
+against canonical SHA-256 checksums.
 
-This experiment was designed to investigate diagnostic behaviour,
-not to establish clinical performance.
+Repeated simulations within the validated container
+environment produced identical FASTQ and read provenance
+checksum manifests.
 
-Separate pathogen assemblies were used for simulation and
-detection. Detector thresholds were frozen before alignment,
-and predictions were frozen before formal ground-truth evaluation.
+Reproducibility evidence is available in:
 
-However, the simulation composition was known before threshold
-freezing. Independent sample-level held-out validation and
-cross-validation were not performed.
+- [Canonical scientific checksums](assets/validation/canonical_results.sha256)
+- [Canonical simulation checksums](assets/validation/canonical_simulation_checksums.tsv)
+- [Final regression verification](docs/validation/final_regression/reproducibility_verification.tsv)
+- [Final execution trace](docs/validation/final_regression/trace.tsv)
 
-The small number of positive samples also introduces considerable
-uncertainty into the performance estimates. For example, the
-observed sensitivity of 66.67% has an exact 95% binomial confidence
-interval of approximately 9.43-99.16%. These intervals are
-descriptive because diagnostic pairs within a sample are not
-necessarily independent.
+Deterministic reproducibility is established within the
+tested container environment. Identical outputs across
+arbitrary software versions and platforms are not assumed.
 
-Other limitations include the use of a single human chromosome,
-one reagent batch, one extraction blank and simplified recovery
-and sequencing-error models.
+## Limitations
 
-The simulated fragment lengths follow the long-read benchmark
-design rather than the substantially shorter fragment lengths
-typically associated with native plasma cfDNA.
+- The benchmark contains a small number of simulated
+  samples and a restricted diagnostic organism panel.
+- Human chromosome 22 is used instead of the complete
+  human genome.
+- Fragment lengths follow the long-read benchmark design
+  rather than typical native plasma cfDNA distributions.
+- Molecular recovery and sequencing errors are represented
+  using simplified statistical models.
+- Each simulated dataset contains one reagent batch and
+  one extraction blank.
+- The contamination model assumes equal patient and blank
+  exposure during inference.
+- Pathogen species and concentration are confounded in the
+  positive sample design.
+- Detector thresholds are heuristic and are not clinically
+  calibrated.
+- Independent validation uses the same simulation model
+  and reference panel with a different random seed.
+- Confidence intervals are descriptive and do not account
+  for within-sample or batch dependence.
 
-Pathogen species and concentration are also confounded: each
-positive concentration is represented by a different species.
-The experiment cannot independently estimate species-specific
-concentration-response relationships.
-
-Two clinical failure modes are particularly relevant:
-
-**Reagent contamination.** Genuine pathogen DNA may be detected
-in an uninfected patient. Multiple extraction blanks, batch-aware
-background estimation and orthogonal confirmation would help
-reduce this risk.
-
-**Reference database limitations.** Divergent strains or missing
-reference genomes may reduce alignment sensitivity or introduce
-ambiguous species assignments. Broader reference diversity and
-independent validation against unseen strains would help address
-this problem.
-
-## Future directions
-
-With a larger dataset and additional computational resources,
-I would prioritise two extensions.
-
-First, independent validation across multiple reagent batches,
-pathogen strains, concentrations and extraction controls would
-allow the diagnostic thresholds and contamination model to be
-assessed under more representative conditions.
-
-Second, incorporating empirical plasma fragment-length
-distributions, molecular recovery measurements and observed
-Nanopore error profiles would reduce dependence on assumed
-simulation parameters.
+PlasmaSentinel is intended for computational research and
+methodological evaluation. It is not validated for clinical
+diagnosis or patient management.
 
 ## Author
 
 Kizito Ibeojo Sylvester-Ali
-
-Research interests: computational genomics, pathogen genomic
-surveillance, reproducible bioinformatics and statistical
-approaches to infectious disease diagnostics.
-
-PlasmaSentinel is intended for research and methodological
-evaluation, not clinical diagnosis or patient management.
-
